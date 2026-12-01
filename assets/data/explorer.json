@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-01T11:52:32+00:00",
+ "generated_at": "2026-12-01T23:56:20+00:00",
  "source": "ClinicalTrials.gov API v2",
  "queries": [
   "Lu-177",
@@ -69,15 +69,15 @@
   "Azedra"
  ],
  "totals": {
-  "trials": 1805,
+  "trials": 1821,
   "queries": 64,
   "with_brazil": 20
  },
  "facets": {
   "isotope": {
-   "177Lu": 413,
-   "90Y": 347,
-   "131I": 263,
+   "177Lu": 420,
+   "90Y": 349,
+   "131I": 264,
    "223Ra": 116,
    "225Ac": 49,
    "166Ho": 24,
@@ -92,16 +92,16 @@
    "213Bi": 1
   },
   "ligand": {
-   "FAPI": 251,
-   "DOTATATE": 186,
+   "FAPI": 256,
+   "DOTATATE": 189,
    "Microspheres": 178,
    "anti-CD20": 135,
-   "PSMA-617": 123,
+   "PSMA-617": 124,
    "MIBG": 99,
-   "PSMA-other": 93,
+   "PSMA-other": 94,
    "DOTATOC": 46,
    "CXCR4": 39,
-   "PSMA-I&T": 30,
+   "PSMA-I&T": 31,
    "GRPR/NeoB": 18,
    "CAIX": 18,
    "DOTANOC": 11,
@@ -111,9 +111,9 @@
    "rh-PSMA": 2
   },
   "target": {
-   "FAP": 251,
-   "PSMA": 248,
-   "SSTR": 243,
+   "FAP": 256,
+   "PSMA": 251,
+   "SSTR": 246,
    "Vascular (intra-arterial)": 178,
    "CD20": 135,
    "NET (norepinephrine)": 99,
@@ -125,64 +125,64 @@
    "GPC3": 2
   },
   "drug_class": {
-   "Beta-": 1053,
-   "Outro": 532,
+   "Beta-": 1063,
+   "Outro": 538,
    "Alfa": 191,
    "Beta- (microsfera)": 24,
    "Beta-/Auger": 5
   },
   "phase": {
-   "Phase 2": 454,
-   "Phase 1": 338,
-   "N/A": 303,
-   "NA": 243,
-   "Phase 1 / Phase 2": 192,
-   "Phase 3": 125,
+   "Phase 2": 455,
+   "Phase 1": 339,
+   "N/A": 309,
+   "NA": 247,
+   "Phase 1 / Phase 2": 195,
+   "Phase 3": 126,
    "EARLY_Phase 1": 97,
    "Phase 2 / Phase 3": 30,
    "Phase 4": 23
   },
   "status": {
-   "COMPLETED": 629,
-   "RECRUITING": 421,
-   "UNKNOWN": 233,
-   "TERMINATED": 169,
+   "COMPLETED": 637,
+   "RECRUITING": 416,
+   "UNKNOWN": 242,
+   "TERMINATED": 172,
    "ACTIVE_NOT_RECRUITING": 138,
-   "NOT_YET_RECRUITING": 92,
+   "NOT_YET_RECRUITING": 94,
    "WITHDRAWN": 79,
    "NO_LONGER_AVAILABLE": 13,
    "ENROLLING_BY_INVITATION": 9,
-   "SUSPENDED": 9,
+   "SUSPENDED": 8,
    "APPROVED_FOR_MARKETING": 7,
    "AVAILABLE": 4,
    "TEMPORARILY_NOT_AVAILABLE": 2
   },
   "sponsor_class": {
-   "OTHER": 1293,
-   "INDUSTRY": 408,
+   "OTHER": 1304,
+   "INDUSTRY": 412,
    "NIH": 53,
-   "OTHER_GOV": 26,
+   "OTHER_GOV": 27,
    "NETWORK": 22,
    "FED": 3
   },
   "neoplasia": {
-   "Próstata": 381,
-   "Outro": 359,
-   "NET GEP": 213,
-   "CHC": 174,
+   "Próstata": 383,
+   "Outro": 362,
+   "NET GEP": 216,
+   "CHC": 176,
    "Linfoma": 174,
-   "Tireoide": 75,
-   "Mama": 60,
+   "Tireoide": 76,
+   "Mama": 61,
    "Neuroblastoma": 55,
    "Metástase hepática": 51,
    "Colorretal": 33,
-   "Pâncreas": 31,
+   "Pâncreas": 32,
+   "Glioma/GBM": 31,
    "Sólidos avançados": 31,
-   "Glioma/GBM": 30,
    "Renal (ccRCC)": 27,
    "Mieloma": 27,
    "PPGL": 19,
-   "Pulmão (NSCLC)": 14,
+   "Pulmão (NSCLC)": 16,
    "Sarcoma": 12,
    "Ovário": 11,
    "Urotelial": 8,
@@ -192,27 +192,27 @@
    "Ósseo (mets)": 3
   },
   "neoplasia_all": {
-   "Próstata": 381,
-   "NET GEP": 221,
-   "CHC": 182,
+   "Próstata": 383,
+   "NET GEP": 224,
+   "CHC": 184,
    "Linfoma": 177,
-   "Colorretal": 97,
+   "Colorretal": 98,
    "Metástase hepática": 91,
-   "Tireoide": 87,
+   "Tireoide": 88,
+   "Mama": 82,
    "Neuroblastoma": 81,
-   "Mama": 81,
-   "Sólidos avançados": 77,
-   "Glioma/GBM": 76,
+   "Sólidos avançados": 79,
+   "Glioma/GBM": 77,
    "Ósseo (mets)": 67,
-   "Pâncreas": 55,
-   "Pulmão (SCLC)": 46,
+   "Pâncreas": 57,
+   "Pulmão (SCLC)": 48,
+   "Sarcoma": 46,
    "PPGL": 44,
-   "Sarcoma": 44,
    "Mieloma": 33,
    "Renal (ccRCC)": 32,
-   "Pulmão (NSCLC)": 29,
-   "Cabeça e pescoço": 29,
-   "Ovário": 26,
+   "Pulmão (NSCLC)": 31,
+   "Cabeça e pescoço": 30,
+   "Ovário": 27,
    "Melanoma": 18,
    "Urotelial": 14,
    "NET pulmonar": 4
@@ -292,7 +292,7 @@
    "has_brazil": false,
    "start_date": "2026-03-31",
    "primary_completion": "2034-09-09",
-   "last_update": "2026-10-02",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT07200830"
   },
   {
@@ -535,8 +535,41 @@
    "has_brazil": true,
    "start_date": "2026-05-04",
    "primary_completion": "2029-06-04",
-   "last_update": "2026-10-19",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT07611110"
+  },
+  {
+   "nct": "NCT07795268",
+   "title": "Study to Evaluate the Efficacy and Safety of 177Lu-NYM032 Injection in Participants With Progressive, PSMA-Positive Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
+   "phase": "Phase 3",
+   "status": "RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "PSMA-other",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "177Lu-NYM032 injection",
+   "sponsor": "Norroy Bioscience Co., LTD",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Prostate Cancer"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "177Lu-NYM032 injection",
+    "Best supportive/best standard of care"
+   ],
+   "enrollment": 600,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-11-13",
+   "primary_completion": "2028-11-30",
+   "last_update": "2026-11-19",
+   "url": "https://clinicaltrials.gov/study/NCT07795268"
   },
   {
    "nct": "NCT06520345",
@@ -1415,7 +1448,7 @@
    "has_brazil": false,
    "start_date": "2025-02-06",
    "primary_completion": "2027-12",
-   "last_update": "2025-02-07",
+   "last_update": "2026-11-06",
    "url": "https://clinicaltrials.gov/study/NCT06782412"
   },
   {
@@ -1646,7 +1679,7 @@
     "TLX-101-Tx + Lomustine",
     "TLX101-Tx"
    ],
-   "enrollment": 50,
+   "enrollment": 51,
    "countries": [
     "Australia",
     "Austria",
@@ -1655,8 +1688,8 @@
    ],
    "has_brazil": false,
    "start_date": "2025-11-02",
-   "primary_completion": "2027-07",
-   "last_update": "2026-08-11",
+   "primary_completion": "2028-07",
+   "last_update": "2026-11-16",
    "url": "https://clinicaltrials.gov/study/NCT07100730"
   },
   {
@@ -1794,7 +1827,7 @@
    "has_brazil": false,
    "start_date": "2020-06-02",
    "primary_completion": "2036-01-30",
-   "last_update": "2026-10-16",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT04074135"
   },
   {
@@ -1931,7 +1964,7 @@
    "has_brazil": false,
    "start_date": "2025-02-06",
    "primary_completion": "2030-04-11",
-   "last_update": "2026-10-02",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT06632977"
   },
   {
@@ -2333,41 +2366,10 @@
     "China"
    ],
    "has_brazil": false,
-   "start_date": "2023-06-12",
-   "primary_completion": "2026-03-01",
-   "last_update": "2026-01-20",
+   "start_date": "2025-12-25",
+   "primary_completion": "2026-11-01",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT07350707"
-  },
-  {
-   "nct": "NCT06773663",
-   "title": "Application of Al18F-NOTA-Pentixafor PET/CT for Primary Aldosteronism",
-   "phase": "Phase 1 / Phase 2",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "CXCR4",
-   "target": "CXCR4",
-   "drug_class": "Outro",
-   "drug": "Al18F-NOTA-Pentixafor PET/CT",
-   "sponsor": "Peking Union Medical College Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Primary Aldosteronism",
-    "Primary Aldosteronism Due to Aldosterone Producing Adenoma"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "Al18F-NOTA-Pentixafor PET/CT"
-   ],
-   "enrollment": 150,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-12-30",
-   "primary_completion": "2026-05-30",
-   "last_update": "2025-02-26",
-   "url": "https://clinicaltrials.gov/study/NCT06773663"
   },
   {
    "nct": "NCT04954820",
@@ -2442,7 +2444,7 @@
    "has_brazil": false,
    "start_date": "2026-05-18",
    "primary_completion": "2028-09",
-   "last_update": "2026-10-21",
+   "last_update": "2026-11-20",
    "url": "https://clinicaltrials.gov/study/NCT07278479"
   },
   {
@@ -2516,7 +2518,7 @@
    "has_brazil": false,
    "start_date": "2017-10-10",
    "primary_completion": "2030-01-01",
-   "last_update": "2026-10-26",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT03206060"
   },
   {
@@ -2585,7 +2587,7 @@
    "has_brazil": false,
    "start_date": "2025-08-24",
    "primary_completion": "2029-08",
-   "last_update": "2026-10-02",
+   "last_update": "2026-11-24",
    "url": "https://clinicaltrials.gov/study/NCT06955169"
   },
   {
@@ -2660,7 +2662,7 @@
    "has_brazil": false,
    "start_date": "2024-05-03",
    "primary_completion": "2029-12-31",
-   "last_update": "2025-07-22",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT06395402"
   },
   {
@@ -2847,6 +2849,42 @@
    "url": "https://clinicaltrials.gov/study/NCT04917484"
   },
   {
+   "nct": "NCT05663710",
+   "title": "Phase 1b/2 Study of Combination 177Lu Girentuximab Plus Cabozantinib and Nivolumab in Treatment naïve Patients With Advanced Clear Cell RCC",
+   "phase": "Phase 1 / Phase 2",
+   "status": "RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "CAIX",
+   "target": "CAIX",
+   "drug_class": "Beta-",
+   "drug": "177Lu girentuximab",
+   "sponsor": "M.D. Anderson Cancer Center",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Advanced Cancer",
+    "Clear Cell Renal Cell Carcinoma"
+   ],
+   "neoplasia": "Renal (ccRCC)",
+   "neoplasia_all": [
+    "Renal (ccRCC)"
+   ],
+   "interventions": [
+    "177Lu girentuximab",
+    "Nivolumab",
+    "Cabozantinib",
+    "ArabinoFuranosylGuanine [18F]F-AraG"
+   ],
+   "enrollment": 100,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-06-30",
+   "primary_completion": "2027-10-30",
+   "last_update": "2026-11-03",
+   "url": "https://clinicaltrials.gov/study/NCT05663710"
+  },
+  {
    "nct": "NCT05773274",
    "title": "Comparing Retreatment of 177Lu-DOTATATE PRRT Versus the Usual Treatment in Patients With Metastatic Unresectable Gastroenteropancreatic Neuroendocrine Tumors, NET RETREAT Trial",
    "phase": "Phase 2",
@@ -2884,7 +2922,7 @@
    "has_brazil": false,
    "start_date": "2024-01-12",
    "primary_completion": "2029-04-30",
-   "last_update": "2026-10-28",
+   "last_update": "2026-11-27",
    "url": "https://clinicaltrials.gov/study/NCT05773274"
   },
   {
@@ -3022,8 +3060,8 @@
    ],
    "has_brazil": false,
    "start_date": "2023-12-14",
-   "primary_completion": "2026-05",
-   "last_update": "2025-07-11",
+   "primary_completion": "2026-11",
+   "last_update": "2026-11-09",
    "url": "https://clinicaltrials.gov/study/NCT05560659"
   },
   {
@@ -3315,7 +3353,7 @@
    "has_brazil": false,
    "start_date": "2024-09-23",
    "primary_completion": "2029-12-01",
-   "last_update": "2026-10-22",
+   "last_update": "2026-11-27",
    "url": "https://clinicaltrials.gov/study/NCT06246357"
   },
   {
@@ -3495,7 +3533,7 @@
    "has_brazil": false,
    "start_date": "2023-02-03",
    "primary_completion": "2032-09-01",
-   "last_update": "2026-10-19",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT04665739"
   },
   {
@@ -3595,7 +3633,7 @@
    "has_brazil": false,
    "start_date": "2025-01-29",
    "primary_completion": "2027-04-30",
-   "last_update": "2025-07-03",
+   "last_update": "2026-11-02",
    "url": "https://clinicaltrials.gov/study/NCT06790082"
   },
   {
@@ -3745,7 +3783,7 @@
    "has_brazil": false,
    "start_date": "2022-11-21",
    "primary_completion": "2028-11",
-   "last_update": "2026-07-20",
+   "last_update": "2026-11-16",
    "url": "https://clinicaltrials.gov/study/NCT05278208"
   },
   {
@@ -3788,7 +3826,7 @@
    "has_brazil": false,
    "start_date": "2024-07-19",
    "primary_completion": "2028-10",
-   "last_update": "2026-10-06",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT06590857"
   },
   {
@@ -4075,7 +4113,7 @@
    "has_brazil": false,
    "start_date": "2022-10-03",
    "primary_completion": "2027-07-01",
-   "last_update": "2026-10-16",
+   "last_update": "2026-11-24",
    "url": "https://clinicaltrials.gov/study/NCT04086485"
   },
   {
@@ -4105,9 +4143,9 @@
     "China"
    ],
    "has_brazil": false,
-   "start_date": "2025-05-14",
+   "start_date": "2025-07-01",
    "primary_completion": "2029-06-20",
-   "last_update": "2026-01-07",
+   "last_update": "2026-11-23",
    "url": "https://clinicaltrials.gov/study/NCT06970119"
   },
   {
@@ -4172,7 +4210,7 @@
    "has_brazil": false,
    "start_date": "2021-10-25",
    "primary_completion": "2030-11-30",
-   "last_update": "2026-10-26",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT04927416"
   },
   {
@@ -4482,8 +4520,8 @@
    ],
    "has_brazil": false,
    "start_date": "2025-05-13",
-   "primary_completion": "2026-09-01",
-   "last_update": "2026-05-26",
+   "primary_completion": "2027-01-01",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT06574880"
   },
   {
@@ -4666,6 +4704,38 @@
    "url": "https://clinicaltrials.gov/study/NCT07056790"
   },
   {
+   "nct": "NCT07953049",
+   "title": "A Study of [177Lu]Lu-XT381 in Participants With PSMA-Positive Metastatic Castration-Resistant Prostate Cancer",
+   "phase": "Phase 1 / Phase 2",
+   "status": "RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "PSMA-other",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "[177Lu]Lu-XT381 Injection",
+   "sponsor": "Sinotau Pharmaceutical Group",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Metastatic Castration-resistant Prostate Cancer (CRPC)"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "[177Lu]Lu-XT381 Injection"
+   ],
+   "enrollment": 40,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-11",
+   "primary_completion": "2027-09",
+   "last_update": "2026-11-23",
+   "url": "https://clinicaltrials.gov/study/NCT07953049"
+  },
+  {
    "nct": "NCT05691465",
    "title": "Testing the Safety and Effectiveness of Radiation-based Treatment (Lutetium Lu 177 Dotatate) for Metastatic Prostate Cancer That Has Neuroendocrine Cells",
    "phase": "Phase 2",
@@ -4702,7 +4772,7 @@
    "has_brazil": false,
    "start_date": "2023-12-27",
    "primary_completion": "2027-06-01",
-   "last_update": "2026-10-14",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT05691465"
   },
   {
@@ -4806,39 +4876,6 @@
    "url": "https://clinicaltrials.gov/study/NCT04871607"
   },
   {
-   "nct": "NCT06375915",
-   "title": "Precision Medicine in Patients With Unresectable CholAngiocarcinoma: RadioEmbolization and Combined Biological Therapy",
-   "phase": "Phase 2",
-   "status": "RECRUITING",
-   "isotope": "90Y",
-   "ligand": "",
-   "target": "",
-   "drug_class": "Beta-",
-   "drug": "radioembolization with Y-90",
-   "sponsor": "Francesco De Cobelli",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Intrahepatic Cholangiocarcinoma"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "radioembolization with Y-90",
-    "Durvalumab",
-    "Cisplatin",
-    "Gemcitabine"
-   ],
-   "enrollment": 33,
-   "countries": [
-    "Italy"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-04-30",
-   "primary_completion": "2027-05",
-   "last_update": "2026-09-21",
-   "url": "https://clinicaltrials.gov/study/NCT06375915"
-  },
-  {
    "nct": "NCT06707233",
    "title": "Y-90 SIRT for Unresectable HCC Larger Than 7cm",
    "phase": "Phase 2",
@@ -4901,6 +4938,39 @@
    "primary_completion": "2026-06-30",
    "last_update": "2026-03-19",
    "url": "https://clinicaltrials.gov/study/NCT07482059"
+  },
+  {
+   "nct": "NCT06081686",
+   "title": "Study of [177Lu] Lu-XT033 Injection in Patients With Metastatic Prostate Cancer",
+   "phase": "Phase 1 / Phase 2",
+   "status": "RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "Phase I:[177Lu]Lu-XT033 Injection",
+   "sponsor": "Sinotau Pharmaceutical Group",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Prostate Cancer"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "Phase I:[177Lu]Lu-XT033 Injection",
+    "Phase II:[177Lu]Lu-XT033 Injection"
+   ],
+   "enrollment": 32,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-09-13",
+   "primary_completion": "2027-12-31",
+   "last_update": "2026-11-13",
+   "url": "https://clinicaltrials.gov/study/NCT06081686"
   },
   {
    "nct": "NCT06568562",
@@ -5086,45 +5156,6 @@
    "primary_completion": "2026-12-01",
    "last_update": "2026-04-22",
    "url": "https://clinicaltrials.gov/study/NCT05655949"
-  },
-  {
-   "nct": "NCT05668962",
-   "title": "Restor. I-131 Upt. + Selpercatinib in RET F-P RAI-R TC",
-   "phase": "Phase 2",
-   "status": "RECRUITING",
-   "isotope": "131I",
-   "ligand": "",
-   "target": "",
-   "drug_class": "Beta-",
-   "drug": "Sodium Iodine I-131",
-   "sponsor": "Massachusetts General Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Thyroid Cancer",
-    "Thyroid Carcinoma",
-    "Metastatic Thyroid Cancer",
-    "Follicular Thyroid Cancer",
-    "Unresectable Thyroid Gland Carcinoma",
-    "Papillary Thyroid Cancer"
-   ],
-   "neoplasia": "Tireoide",
-   "neoplasia_all": [
-    "Tireoide"
-   ],
-   "interventions": [
-    "Selpercatinib",
-    "Sodium Iodine I-131",
-    "rhTSH"
-   ],
-   "enrollment": 30,
-   "countries": [
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-03-01",
-   "primary_completion": "2025-03-01",
-   "last_update": "2024-12-12",
-   "url": "https://clinicaltrials.gov/study/NCT05668962"
   },
   {
    "nct": "NCT06166576",
@@ -5504,6 +5535,72 @@
    "url": "https://clinicaltrials.gov/study/NCT07586046"
   },
   {
+   "nct": "NCT07737925",
+   "title": "LuX: Xaluritamig in Participants With Metastatic Castrate Resistant Prostate Cancer and Suboptimal Response to Lutetium 177 Vipivotide Tetraxetan",
+   "phase": "Phase 2",
+   "status": "RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "PSMA-617",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "Xaluritamig",
+   "sponsor": "Thomas Jefferson University",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Prostate Cancer",
+    "Metastatic Castrate Resistant Prostate Cancer"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "Xaluritamig"
+   ],
+   "enrollment": 30,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-11",
+   "primary_completion": "2030-10",
+   "last_update": "2026-11-30",
+   "url": "https://clinicaltrials.gov/study/NCT07737925"
+  },
+  {
+   "nct": "NCT07835906",
+   "title": "68Ga-NYM215 in NENs",
+   "phase": "Phase 1 / Phase 2",
+   "status": "RECRUITING",
+   "isotope": "",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Outro",
+   "drug": "68Ga-DOTATATE PET/CT",
+   "sponsor": "Peking Union Medical College Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Neuroendocrine Neoplasms"
+   ],
+   "neoplasia": "NET GEP",
+   "neoplasia_all": [
+    "NET GEP"
+   ],
+   "interventions": [
+    "68Ga-NYM215 PET/CT",
+    "68Ga-DOTATATE PET/CT"
+   ],
+   "enrollment": 30,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-09-10",
+   "primary_completion": "2027-09-10",
+   "last_update": "2026-11-12",
+   "url": "https://clinicaltrials.gov/study/NCT07835906"
+  },
+  {
    "nct": "NCT06126588",
    "title": "Combination of Everolimus and 177Lu-DOTATATE in the Treatment of Grades 2 and 3 Refractory Meningioma: a Phase IIb Clinical Trial",
    "phase": "Phase 2",
@@ -5683,12 +5780,14 @@
     "Lithuania",
     "Netherlands",
     "Norway",
-    "Sweden"
+    "Spain",
+    "Sweden",
+    "United Kingdom"
    ],
    "has_brazil": false,
    "start_date": "2021-05-19",
-   "primary_completion": "2026-05-20",
-   "last_update": "2025-02-11",
+   "primary_completion": "2032-12-31",
+   "last_update": "2026-11-09",
    "url": "https://clinicaltrials.gov/study/NCT04903899"
   },
   {
@@ -6054,8 +6153,8 @@
    ],
    "has_brazil": false,
    "start_date": "2025-04-07",
-   "primary_completion": "2026-09-01",
-   "last_update": "2026-08-20",
+   "primary_completion": "2027-04-01",
+   "last_update": "2026-11-20",
    "url": "https://clinicaltrials.gov/study/NCT06555133"
   },
   {
@@ -6439,7 +6538,7 @@
    "has_brazil": false,
    "start_date": "2024-03-29",
    "primary_completion": "2026-12-31",
-   "last_update": "2026-07-15",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT06066437"
   },
   {
@@ -6521,7 +6620,7 @@
    "has_brazil": false,
    "start_date": "2025-08-06",
    "primary_completion": "2030-04",
-   "last_update": "2026-10-26",
+   "last_update": "2026-11-04",
    "url": "https://clinicaltrials.gov/study/NCT07114601"
   },
   {
@@ -6598,7 +6697,7 @@
    "has_brazil": false,
    "start_date": "2023-11-01",
    "primary_completion": "2027-06-21",
-   "last_update": "2026-09-28",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT06095089"
   },
   {
@@ -6644,7 +6743,7 @@
    "has_brazil": false,
    "start_date": "2025-10-22",
    "primary_completion": "2028-07",
-   "last_update": "2026-10-27",
+   "last_update": "2026-11-04",
    "url": "https://clinicaltrials.gov/study/NCT07213791"
   },
   {
@@ -6684,7 +6783,7 @@
    "has_brazil": false,
    "start_date": "2023-04-26",
    "primary_completion": "2027-08-31",
-   "last_update": "2026-09-25",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT05818683"
   },
   {
@@ -6810,8 +6909,8 @@
    ],
    "has_brazil": false,
    "start_date": "2025-11-24",
-   "primary_completion": "2029-05-09",
-   "last_update": "2026-10-09",
+   "primary_completion": "2029-07-17",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT07261631"
   },
   {
@@ -6904,7 +7003,7 @@
    "has_brazil": false,
    "start_date": "2026-06-16",
    "primary_completion": "2032-05-24",
-   "last_update": "2026-08-27",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT07660055"
   },
   {
@@ -7172,7 +7271,7 @@
    "has_brazil": false,
    "start_date": "2025-12-03",
    "primary_completion": "2027-02",
-   "last_update": "2026-09-15",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT07165132"
   },
   {
@@ -7208,37 +7307,6 @@
    "url": "https://clinicaltrials.gov/study/NCT05687747"
   },
   {
-   "nct": "NCT05121779",
-   "title": "Head-to-head Comparison of Diagnosis Value of Pulmonary Fibrosis on 68Ga-FAPI-04 and 18F-FDG PET-CT",
-   "phase": "Phase 1",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "68Ga-FAPI",
-   "sponsor": "Peking Union Medical College Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Pulmonary Fibrosis"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "68Ga-FAPI",
-    "18F-FDG"
-   ],
-   "enrollment": 80,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2021-11-18",
-   "primary_completion": "2025-12-01",
-   "last_update": "2024-11-25",
-   "url": "https://clinicaltrials.gov/study/NCT05121779"
-  },
-  {
    "nct": "NCT06943495",
    "title": "Personalized vs. Fixed-Activity 177Lu-PSMA-617 Radiopharmaceutical Therapy (PRODIGY-2)",
    "phase": "Phase 1",
@@ -7268,7 +7336,7 @@
    "has_brazil": false,
    "start_date": "2025-08-15",
    "primary_completion": "2029-03",
-   "last_update": "2025-09-09",
+   "last_update": "2026-11-12",
    "url": "https://clinicaltrials.gov/study/NCT06943495"
   },
   {
@@ -7296,9 +7364,9 @@
     "United States"
    ],
    "has_brazil": false,
-   "start_date": "2026-11-01",
+   "start_date": "2026-10-22",
    "primary_completion": "2028-09",
-   "last_update": "2026-08-19",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT07197671"
   },
   {
@@ -7364,7 +7432,7 @@
    "has_brazil": false,
    "start_date": "2026-07-07",
    "primary_completion": "2029-05",
-   "last_update": "2026-09-18",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT07688187"
   },
   {
@@ -7499,7 +7567,7 @@
    "has_brazil": false,
    "start_date": "2022-11-16",
    "primary_completion": "2028-03-31",
-   "last_update": "2026-05-26",
+   "last_update": "2026-11-12",
    "url": "https://clinicaltrials.gov/study/NCT05195710"
   },
   {
@@ -7540,83 +7608,6 @@
    "primary_completion": "2026-10",
    "last_update": "2026-05-26",
    "url": "https://clinicaltrials.gov/study/NCT06492122"
-  },
-  {
-   "nct": "NCT05283330",
-   "title": "Safety and Tolerability of ²¹²Pb-DOTAM-GRPR1 in Adult Subjects With Recurrent or Metastatic GRPR-expressing Tumors",
-   "phase": "Phase 1",
-   "status": "RECRUITING",
-   "isotope": "212Pb",
-   "ligand": "GRPR/NeoB",
-   "target": "GRPR",
-   "drug_class": "Alfa",
-   "drug": "²¹²Pb-DOTAM-GRPR1",
-   "sponsor": "Orano Med Theranostics, SAS",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Cervical Cancer",
-    "Breast Cancer",
-    "Colon Cancer",
-    "NSCLC",
-    "mCRPC (Metastatic Castration-resistant Prostate Cancer)",
-    "Glioblastoma",
-    "Nonsmall Cell Lung Cancer"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata",
-    "Mama",
-    "Pulmão (NSCLC)",
-    "Pulmão (SCLC)",
-    "Colorretal",
-    "Glioma/GBM"
-   ],
-   "interventions": [
-    "²¹²Pb-DOTAM-GRPR1"
-   ],
-   "enrollment": 48,
-   "countries": [
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2022-12-22",
-   "primary_completion": "2027-01",
-   "last_update": "2026-06-11",
-   "url": "https://clinicaltrials.gov/study/NCT05283330"
-  },
-  {
-   "nct": "NCT07156565",
-   "title": "Actinium Therapy for Late-stage Aggressive Sarcomas",
-   "phase": "Phase 1",
-   "status": "RECRUITING",
-   "isotope": "225Ac",
-   "ligand": "",
-   "target": "",
-   "drug_class": "Alfa",
-   "drug": "[Ac 225]RTX-2358",
-   "sponsor": "Ratio Therapeutics, Inc.",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Advanced Soft Tissue Sarcoma"
-   ],
-   "neoplasia": "Sarcoma",
-   "neoplasia_all": [
-    "Sarcoma"
-   ],
-   "interventions": [
-    "[Ac 225]RTX-2358",
-    "[Cu64]LNTH-1363S"
-   ],
-   "enrollment": 48,
-   "countries": [
-    "Canada",
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2025-11-12",
-   "primary_completion": "2028-01",
-   "last_update": "2026-08-28",
-   "url": "https://clinicaltrials.gov/study/NCT07156565"
   },
   {
    "nct": "NCT07054346",
@@ -7823,36 +7814,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06389123"
   },
   {
-   "nct": "NCT06688305",
-   "title": "68Ga-NI-FAPI PET/CT: First-in-human Study",
-   "phase": "EARLY_Phase 1",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "68Ga-NI-FAPI",
-   "sponsor": "First Affiliated Hospital of Fujian Medical University",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Malignant Neoplasm"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "68Ga-NI-FAPI"
-   ],
-   "enrollment": 40,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-08-01",
-   "primary_completion": "2025-07-31",
-   "last_update": "2024-11-14",
-   "url": "https://clinicaltrials.gov/study/NCT06688305"
-  },
-  {
    "nct": "NCT07391839",
    "title": "MDN-001 Injection for the Treatment of Unresectable Primary Hepatocellular Carcinoma.",
    "phase": "Phase 1",
@@ -7918,6 +7879,39 @@
    "url": "https://clinicaltrials.gov/study/NCT07287748"
   },
   {
+   "nct": "NCT05178693",
+   "title": "Lutathera and ASTX727 in Neuroendocrine Tumours",
+   "phase": "Phase 1",
+   "status": "RECRUITING",
+   "isotope": "",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Outro",
+   "drug": "ASTX727",
+   "sponsor": "Imperial College London",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Neuroendocrine Tumors"
+   ],
+   "neoplasia": "NET GEP",
+   "neoplasia_all": [
+    "NET GEP"
+   ],
+   "interventions": [
+    "ASTX727",
+    "Lutathera"
+   ],
+   "enrollment": 37,
+   "countries": [
+    "United Kingdom"
+   ],
+   "has_brazil": false,
+   "start_date": "2022-04-25",
+   "primary_completion": "2027-05-30",
+   "last_update": "2026-11-12",
+   "url": "https://clinicaltrials.gov/study/NCT05178693"
+  },
+  {
    "nct": "NCT05303467",
    "title": "A Feasibility Study to Evaluate the Safety of the TheraSphere Glioblastoma (GBM) Device in Patients With Recurrent GBM",
    "phase": "Phase 1",
@@ -7947,7 +7941,7 @@
    "has_brazil": false,
    "start_date": "2022-07-30",
    "primary_completion": "2027-01-31",
-   "last_update": "2026-10-30",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT05303467"
   },
   {
@@ -8183,44 +8177,6 @@
    "url": "https://clinicaltrials.gov/study/NCT03198052"
   },
   {
-   "nct": "NCT05093335",
-   "title": "In-Human CXCR4 Imaging of Hematologic and Solid Tumors Using [68Ga]-Pentixafor-PET",
-   "phase": "EARLY_Phase 1",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "CXCR4",
-   "target": "CXCR4",
-   "drug_class": "Outro",
-   "drug": "[68Ga]-Pentixafor",
-   "sponsor": "Memorial Sloan Kettering Cancer Center",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Non-Hodgkin Lymphoma",
-    "Multiple Myeloma",
-    "Histiocytic Neoplasms",
-    "Erdheim-Chester Disease",
-    "Rosai-Dorfman Disease"
-   ],
-   "neoplasia": "Linfoma",
-   "neoplasia_all": [
-    "Linfoma",
-    "Mieloma",
-    "Sólidos avançados"
-   ],
-   "interventions": [
-    "[68Ga]-Pentixafor"
-   ],
-   "enrollment": 30,
-   "countries": [
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2021-10-01",
-   "primary_completion": "2027-10",
-   "last_update": "2026-02-05",
-   "url": "https://clinicaltrials.gov/study/NCT05093335"
-  },
-  {
    "nct": "NCT05398302",
    "title": "Image-Guided Biopsies to Identify Mechanisms of Resistance in Patients With Metastatic Castration Resistant Prostate Cancer Treated With 177Lu-PSMA Radioligand Therapy",
    "phase": "Phase 1",
@@ -8329,7 +8285,7 @@
    "has_brazil": false,
    "start_date": "2024-06-03",
    "primary_completion": "2027-12",
-   "last_update": "2026-02-19",
+   "last_update": "2026-11-02",
    "url": "https://clinicaltrials.gov/study/NCT06305962"
   },
   {
@@ -8499,7 +8455,7 @@
    "has_brazil": false,
    "start_date": "2026-03-16",
    "primary_completion": "2028-10-31",
-   "last_update": "2026-06-01",
+   "last_update": "2026-11-12",
    "url": "https://clinicaltrials.gov/study/NCT07145177"
   },
   {
@@ -8574,37 +8530,34 @@
    "url": "https://clinicaltrials.gov/study/NCT07244393"
   },
   {
-   "nct": "NCT05178693",
-   "title": "Lutathera and ASTX727 in Neuroendocrine Tumours",
-   "phase": "Phase 1",
+   "nct": "NCT06632873",
+   "title": "177Lu-TATE-RGD in Patients With SSTR2 and Integrin αVβ3 Positive Tumors",
+   "phase": "EARLY_Phase 1",
    "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "DOTATATE",
-   "target": "SSTR",
-   "drug_class": "Outro",
-   "drug": "ASTX727",
-   "sponsor": "Imperial College London",
+   "isotope": "177Lu",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "177Lu-TATE-RGD",
+   "sponsor": "Peking Union Medical College Hospital",
    "sponsor_class": "OTHER",
    "conditions": [
-    "Neuroendocrine Tumors"
+    "SSTR2 and Integrin αVβ3 Positive Tumors"
    ],
-   "neoplasia": "NET GEP",
-   "neoplasia_all": [
-    "NET GEP"
-   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
    "interventions": [
-    "ASTX727",
-    "Lutathera"
+    "177Lu-TATE-RGD"
    ],
-   "enrollment": 27,
+   "enrollment": 26,
    "countries": [
-    "United Kingdom"
+    "China"
    ],
    "has_brazil": false,
-   "start_date": "2022-04-25",
-   "primary_completion": "2026-06-30",
-   "last_update": "2025-11-24",
-   "url": "https://clinicaltrials.gov/study/NCT05178693"
+   "start_date": "2024-09-01",
+   "primary_completion": "2025-01-30",
+   "last_update": "2026-11-27",
+   "url": "https://clinicaltrials.gov/study/NCT06632873"
   },
   {
    "nct": "NCT06343038",
@@ -8975,12 +8928,13 @@
    ],
    "enrollment": 21,
    "countries": [
+    "Norway",
     "Sweden"
    ],
    "has_brazil": false,
    "start_date": "2025-10-06",
-   "primary_completion": "2027-01-01",
-   "last_update": "2025-10-01",
+   "primary_completion": "2027-06-01",
+   "last_update": "2026-11-17",
    "url": "https://clinicaltrials.gov/study/NCT07081555"
   },
   {
@@ -9448,37 +9402,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06287944"
   },
   {
-   "nct": "NCT06638034",
-   "title": "Diagnosis of Metastatic Tumors on 68Ga-FAPI-RGD PET-CT and Radioligand Therapy With 177Lu-FAPI-RGD",
-   "phase": "EARLY_Phase 1",
-   "status": "RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Beta-",
-   "drug": "68Ga-FAPI-RGD for PET / CT scan and 177Lu-FAPI-RGD for therapy",
-   "sponsor": "Peking Union Medical College Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "FAP- Expressing Positive Tumors",
-    "RGD- Expressing Positive Tumors"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "68Ga-FAPI-RGD for PET / CT scan and 177Lu-FAPI-RGD for therapy"
-   ],
-   "enrollment": 15,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-05-01",
-   "primary_completion": "2025-01-01",
-   "last_update": "2024-10-15",
-   "url": "https://clinicaltrials.gov/study/NCT06638034"
-  },
-  {
    "nct": "NCT06639191",
    "title": "[177Lu]Lu-AKIR001 First-in-human Study",
    "phase": "EARLY_Phase 1",
@@ -9724,36 +9647,6 @@
    "url": "https://clinicaltrials.gov/study/NCT07898683"
   },
   {
-   "nct": "NCT06632873",
-   "title": "177Lu-TATE-RGD in Patients With SSTR2 and Integrin αVβ3 Positive Tumors",
-   "phase": "EARLY_Phase 1",
-   "status": "RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "",
-   "target": "",
-   "drug_class": "Beta-",
-   "drug": "177Lu-TATE-RGD",
-   "sponsor": "Peking Union Medical College Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "SSTR2 and Integrin αVβ3 Positive Tumors"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "177Lu-TATE-RGD"
-   ],
-   "enrollment": 10,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-09-01",
-   "primary_completion": "2025-01-30",
-   "last_update": "2024-10-15",
-   "url": "https://clinicaltrials.gov/study/NCT06632873"
-  },
-  {
    "nct": "NCT07439120",
    "title": "Safety and Tolerability Study of 68Ga/177Lu-BRP-020063 in Advanced Solid Tumors",
    "phase": "EARLY_Phase 1",
@@ -9782,8 +9675,8 @@
    ],
    "has_brazil": false,
    "start_date": "2026-04-13",
-   "primary_completion": "2026-08-31",
-   "last_update": "2026-06-03",
+   "primary_completion": "2026-12-31",
+   "last_update": "2026-11-19",
    "url": "https://clinicaltrials.gov/study/NCT07439120"
   },
   {
@@ -9991,39 +9884,6 @@
    "url": "https://clinicaltrials.gov/study/NCT07648823"
   },
   {
-   "nct": "NCT07229768",
-   "title": "Clinical Study of 177Lu-CTR-FAPI In the Treatment of Patients With Advanced, Metastatic Solid Tumors",
-   "phase": "EARLY_Phase 1",
-   "status": "RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Beta-",
-   "drug": "177Lu-CTR-FAPI",
-   "sponsor": "Yan Xing",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Pancreatic Cancer"
-   ],
-   "neoplasia": "Pâncreas",
-   "neoplasia_all": [
-    "Pâncreas",
-    "Sólidos avançados"
-   ],
-   "interventions": [
-    "177Lu-CTR-FAPI"
-   ],
-   "enrollment": 4,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2025-10-15",
-   "primary_completion": "2026-11-30",
-   "last_update": "2025-11-17",
-   "url": "https://clinicaltrials.gov/study/NCT07229768"
-  },
-  {
    "nct": "NCT04949282",
    "title": "Spanish Series of Patients Treated With the Radionuclide Lutetium177",
    "phase": "N/A",
@@ -10158,8 +10018,38 @@
    "has_brazil": false,
    "start_date": "1977-06-01",
    "primary_completion": "",
-   "last_update": "2026-10-29",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT00001160"
+  },
+  {
+   "nct": "NCT07928037",
+   "title": "A Study of Real-world Effectiveness of 177Lu-PSMA-617 With and Without Concurrent Androgen Receptor Pathway Inhibitors in Metastatic Castration Resistant Prostate Cancer Patients",
+   "phase": "N/A",
+   "status": "RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "PSMA-617",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "A Study of Real-world Effectiveness of 177Lu-PSMA-617 With and Without Concurren",
+   "sponsor": "Novartis Pharmaceuticals",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Metastatic Castration-Resistant Prostate Cancer"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [],
+   "enrollment": 2045,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-11-10",
+   "primary_completion": "2026-11-25",
+   "last_update": "2026-12-01",
+   "url": "https://clinicaltrials.gov/study/NCT07928037"
   },
   {
    "nct": "NCT06284070",
@@ -10217,7 +10107,7 @@
    "has_brazil": false,
    "start_date": "2026-10-01",
    "primary_completion": "2027-01-31",
-   "last_update": "2026-10-30",
+   "last_update": "2026-11-20",
    "url": "https://clinicaltrials.gov/study/NCT07697989"
   },
   {
@@ -10344,7 +10234,7 @@
    "has_brazil": false,
    "start_date": "2026-09-30",
    "primary_completion": "2031-07-31",
-   "last_update": "2026-10-30",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT07484269"
   },
   {
@@ -10579,8 +10469,8 @@
    ],
    "has_brazil": false,
    "start_date": "2024-09-04",
-   "primary_completion": "2028-02-01",
-   "last_update": "2026-07-13",
+   "primary_completion": "2028-08-01",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT06517719"
   },
   {
@@ -11043,9 +10933,9 @@
     "China"
    ],
    "has_brazil": false,
-   "start_date": "2024-08-01",
+   "start_date": "2025-03-10",
    "primary_completion": "2028-12-31",
-   "last_update": "2026-02-05",
+   "last_update": "2026-11-10",
    "url": "https://clinicaltrials.gov/study/NCT06833437"
   },
   {
@@ -11077,36 +10967,6 @@
    "primary_completion": "2029-08-31",
    "last_update": "2026-03-30",
    "url": "https://clinicaltrials.gov/study/NCT07290270"
-  },
-  {
-   "nct": "NCT06655922",
-   "title": "FAPI Imaging Assessment of Chronic Total Occlusion",
-   "phase": "N/A",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "FAPI Imaging",
-   "sponsor": "Lin Zhao",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Chronic Total Occlusion (CTO)"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "FAPI Imaging"
-   ],
-   "enrollment": 167,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-09-10",
-   "primary_completion": "2026-08-31",
-   "last_update": "2024-10-24",
-   "url": "https://clinicaltrials.gov/study/NCT06655922"
   },
   {
    "nct": "NCT06559371",
@@ -11810,36 +11670,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06467968"
   },
   {
-   "nct": "NCT06635993",
-   "title": "Accuracy of 68Ga-Pentixafor PET/CT for Subtypting Diagnosis in Patients With Primary Aldosteronism Concurrent With Autonomous Cortisol Secretion",
-   "phase": "N/A",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "CXCR4",
-   "target": "CXCR4",
-   "drug_class": "Outro",
-   "drug": "68Ga-Pentixafor PET/CT",
-   "sponsor": "Qifu Li",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Primary Aldosteronism Concurrent With Autonomous Cortisol Secretion"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "68Ga-Pentixafor PET/CT"
-   ],
-   "enrollment": 97,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-08-12",
-   "primary_completion": "2026-08-12",
-   "last_update": "2024-10-10",
-   "url": "https://clinicaltrials.gov/study/NCT06635993"
-  },
-  {
    "nct": "NCT07657494",
    "title": "Predictive Value of Tumor Microenvironment PET/CT for Response and Prognosis in Aggressive Lymphoma",
    "phase": "NA",
@@ -11933,7 +11763,7 @@
    "has_brazil": false,
    "start_date": "2025-06-25",
    "primary_completion": "2027-06-01",
-   "last_update": "2025-06-18",
+   "last_update": "2026-11-19",
    "url": "https://clinicaltrials.gov/study/NCT07027254"
   },
   {
@@ -12666,7 +12496,7 @@
    "has_brazil": false,
    "start_date": "2026-01-22",
    "primary_completion": "2027-06-30",
-   "last_update": "2026-10-21",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT07377487"
   },
   {
@@ -13082,8 +12912,41 @@
    "has_brazil": false,
    "start_date": "2025-11-14",
    "primary_completion": "2027-12-31",
-   "last_update": "2026-09-23",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT07835607"
+  },
+  {
+   "nct": "NCT07925125",
+   "title": "Artificial Intelligence-Assisted 4D Dynamic Long-Axial PET Imaging for the Detection of Early Pancreatic Cancer Lesions",
+   "phase": "N/A",
+   "status": "RECRUITING",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "PET/CT with 18F-FDG and 68Ga-FAPI",
+   "sponsor": "Ruijin Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Pancreas Carcinoma",
+    "PDAC - Pancreatic Ductal Adenocarcinoma"
+   ],
+   "neoplasia": "Pâncreas",
+   "neoplasia_all": [
+    "Pâncreas"
+   ],
+   "interventions": [
+    "PET/CT with 18F-FDG and 68Ga-FAPI"
+   ],
+   "enrollment": 50,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-11-15",
+   "primary_completion": "2028-12-31",
+   "last_update": "2026-11-09",
+   "url": "https://clinicaltrials.gov/study/NCT07925125"
   },
   {
    "nct": "NCT04489719",
@@ -13826,37 +13689,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06601075"
   },
   {
-   "nct": "NCT06684028",
-   "title": "PET Image Exploration of Novel Tracer [68Ga]-FAPI-JNU Imaging Studies in Patients with Malignant Tumors",
-   "phase": "NA",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "68Ga-FAPI-JNU",
-   "sponsor": "Affiliated Hospital of Jiangnan University",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Cancer",
-    "Solid Malignancies"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "68Ga-FAPI-JNU"
-   ],
-   "enrollment": 30,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-07-12",
-   "primary_completion": "2025-07-31",
-   "last_update": "2025-01-22",
-   "url": "https://clinicaltrials.gov/study/NCT06684028"
-  },
-  {
    "nct": "NCT06792318",
    "title": "The Role of FAPI PET-CT in Diagnosing Endometriosis",
    "phase": "NA",
@@ -14038,6 +13870,40 @@
    "url": "https://clinicaltrials.gov/study/NCT07296081"
   },
   {
+   "nct": "NCT07406126",
+   "title": "Yttrium-90 Radioembolization Neoadjuvant Therapy With Immune Marker Profiling and Dosimetry for Potentially Resectable Patients With Colorectal Liver Metastases",
+   "phase": "N/A",
+   "status": "RECRUITING",
+   "isotope": "90Y",
+   "ligand": "Microspheres",
+   "target": "Vascular (intra-arterial)",
+   "drug_class": "Beta-",
+   "drug": "Yttrium-90 Radioembolization with standard systemic therapy",
+   "sponsor": "Fernando Gómez Muñoz",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Colorectal Liver Metastases (CRCLM)",
+    "Unresectable Colorectal Liver Metastases"
+   ],
+   "neoplasia": "Metástase hepática",
+   "neoplasia_all": [
+    "Metástase hepática",
+    "Colorretal"
+   ],
+   "interventions": [
+    "Yttrium-90 Radioembolization with standard systemic therapy"
+   ],
+   "enrollment": 30,
+   "countries": [
+    "Spain"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-08-06",
+   "primary_completion": "2028-07",
+   "last_update": "2026-11-12",
+   "url": "https://clinicaltrials.gov/study/NCT07406126"
+  },
+  {
    "nct": "NCT07476651",
    "title": "Scout Dose of Resin Microspheres",
    "phase": "NA",
@@ -14135,76 +14001,6 @@
    "primary_completion": "2027-12-01",
    "last_update": "2026-10-01",
    "url": "https://clinicaltrials.gov/study/NCT05647564"
-  },
-  {
-   "nct": "NCT05826158",
-   "title": "18F-mFBG LAFOV PET/CT Compared to 123I-mIBG Scintigraphy SPECT/CT for Evaluation of Children With Neuroblastoma",
-   "phase": "NA",
-   "status": "RECRUITING",
-   "isotope": "131I",
-   "ligand": "MIBG",
-   "target": "NET (norepinephrine)",
-   "drug_class": "Beta-",
-   "drug": "18FmFBG imaging on the Large Field of View PET/CT (Total body PET/CT)",
-   "sponsor": "Copenhagen University Hospital, Rigshospitalet",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Neuroblastoma"
-   ],
-   "neoplasia": "Neuroblastoma",
-   "neoplasia_all": [
-    "Neuroblastoma"
-   ],
-   "interventions": [
-    "18FmFBG imaging on the Large Field of View PET/CT (Total body PET/CT)"
-   ],
-   "enrollment": 25,
-   "countries": [
-    "Denmark"
-   ],
-   "has_brazil": false,
-   "start_date": "2022-06-06",
-   "primary_completion": "2025-09-01",
-   "last_update": "2024-11-15",
-   "url": "https://clinicaltrials.gov/study/NCT05826158"
-  },
-  {
-   "nct": "NCT06242119",
-   "title": "Clinical Application of the J-PET Scanner Prototype",
-   "phase": "N/A",
-   "status": "RECRUITING",
-   "isotope": "",
-   "ligand": "PSMA-other",
-   "target": "PSMA",
-   "drug_class": "Outro",
-   "drug": "J-PET scan",
-   "sponsor": "Jagiellonian University",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Prostate Cancer",
-    "Prostatic Hyperplasia",
-    "Prostatic Neoplasms",
-    "Prostate Cancer Metastatic",
-    "Neuroendocrine Tumors",
-    "Neuroendocrine Carcinoma"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata",
-    "NET GEP"
-   ],
-   "interventions": [
-    "J-PET scan"
-   ],
-   "enrollment": 25,
-   "countries": [
-    "Poland"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-03-07",
-   "primary_completion": "2024-08-31",
-   "last_update": "2025-02-19",
-   "url": "https://clinicaltrials.gov/study/NCT06242119"
   },
   {
    "nct": "NCT07169825",
@@ -14519,7 +14315,7 @@
    "has_brazil": false,
    "start_date": "2024-12-13",
    "primary_completion": "2027-08-30",
-   "last_update": "2026-10-29",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT07903987"
   },
   {
@@ -14627,6 +14423,38 @@
    "url": "https://clinicaltrials.gov/study/NCT07563660"
   },
   {
+   "nct": "NCT07913919",
+   "title": "Effect of Anifrolumab on Arterial Inflammation in Systemic Lupus Erythematosus Study",
+   "phase": "NA",
+   "status": "RECRUITING",
+   "isotope": "",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Outro",
+   "drug": "Anifrolumab",
+   "sponsor": "University of Cambridge",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Systemic Lupus Erythematosus",
+    "Atherosclerosis Generalized"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "68-Gallium Dotatate",
+    "Anifrolumab"
+   ],
+   "enrollment": 15,
+   "countries": [
+    "United Kingdom"
+   ],
+   "has_brazil": false,
+   "start_date": "2025-11-28",
+   "primary_completion": "2027-09-01",
+   "last_update": "2026-11-03",
+   "url": "https://clinicaltrials.gov/study/NCT07913919"
+  },
+  {
    "nct": "NCT06962163",
    "title": "Assessement of Potential Interest of [68Ga]Ga-PentixaFor PET/CT in Metastatic Triple Negative Breast Cancer Patients",
    "phase": "NA",
@@ -14687,36 +14515,6 @@
    "primary_completion": "2026-08-01",
    "last_update": "2025-12-26",
    "url": "https://clinicaltrials.gov/study/NCT07303712"
-  },
-  {
-   "nct": "NCT06123676",
-   "title": "Introduction of Y90-PET-CT Post Radioembolisation Therapy Scans",
-   "phase": "NA",
-   "status": "RECRUITING",
-   "isotope": "90Y",
-   "ligand": "Microspheres",
-   "target": "Vascular (intra-arterial)",
-   "drug_class": "Beta-",
-   "drug": "Y90-PET-CT scan",
-   "sponsor": "The Christie NHS Foundation Trust",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Cancer"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "Y90-PET-CT scan"
-   ],
-   "enrollment": 10,
-   "countries": [
-    "United Kingdom"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-10-09",
-   "primary_completion": "2026-05",
-   "last_update": "2024-11-05",
-   "url": "https://clinicaltrials.gov/study/NCT06123676"
   },
   {
    "nct": "NCT07155850",
@@ -14797,35 +14595,37 @@
    "url": "https://clinicaltrials.gov/study/NCT06016855"
   },
   {
-   "nct": "NCT07795268",
-   "title": "Study to Evaluate the Efficacy and Safety of 177Lu-NYM032 Injection in Participants With Progressive, PSMA-Positive Metastatic Castration-Resistant Prostate Cancer (mCRPC)",
-   "phase": "Phase 3",
-   "status": "NOT_YET_RECRUITING",
+   "nct": "NCT07949422",
+   "title": "Application of 177Lu-SSTR2 Antagonist Therapy in Advanced Neuroendocrine Tumors",
+   "phase": "NA",
+   "status": "RECRUITING",
    "isotope": "177Lu",
-   "ligand": "PSMA-other",
-   "target": "PSMA",
+   "ligand": "",
+   "target": "",
    "drug_class": "Beta-",
-   "drug": "177Lu-NYM032 injection",
-   "sponsor": "Norroy Bioscience Co., LTD",
-   "sponsor_class": "INDUSTRY",
+   "drug": "177Lu-SSTR2 Antagonist",
+   "sponsor": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences",
+   "sponsor_class": "OTHER",
    "conditions": [
-    "Prostate Cancer"
+    "NETs",
+    "177Lu"
    ],
-   "neoplasia": "Próstata",
+   "neoplasia": "NET GEP",
    "neoplasia_all": [
-    "Próstata"
+    "NET GEP"
    ],
    "interventions": [
-    "177Lu-NYM032 injection",
-    "Best supportive/best standard of care"
+    "177Lu-SSTR2 Antagonist"
    ],
-   "enrollment": 600,
-   "countries": [],
+   "enrollment": 2,
+   "countries": [
+    "China"
+   ],
    "has_brazil": false,
-   "start_date": "2026-08-31",
-   "primary_completion": "2028-11-30",
-   "last_update": "2026-08-31",
-   "url": "https://clinicaltrials.gov/study/NCT07795268"
+   "start_date": "2026-11-01",
+   "primary_completion": "2028-12-31",
+   "last_update": "2026-11-19",
+   "url": "https://clinicaltrials.gov/study/NCT07949422"
   },
   {
    "nct": "NCT07852195",
@@ -14936,6 +14736,38 @@
    "primary_completion": "2032-01",
    "last_update": "2026-08-14",
    "url": "https://clinicaltrials.gov/study/NCT07766421"
+  },
+  {
+   "nct": "NCT07910760",
+   "title": "TRINITY TRIAL; Trial Of PRRT Plus CAPTEM Vs CAPTEM Alone In Well Differentiated GEP NETS",
+   "phase": "Phase 3",
+   "status": "NOT_YET_RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Beta-",
+   "drug": "Lutetium Lu 177 Dotatate",
+   "sponsor": "Tata Memorial Hospital",
+   "sponsor_class": "OTHER_GOV",
+   "conditions": [
+    "Gastroenteropancreatic Neuroendocrine Tumors"
+   ],
+   "neoplasia": "NET GEP",
+   "neoplasia_all": [
+    "NET GEP"
+   ],
+   "interventions": [
+    "Capecitabine",
+    "Temozolomide (TMZ)",
+    "Lutetium Lu 177 Dotatate"
+   ],
+   "enrollment": 123,
+   "countries": [],
+   "has_brazil": false,
+   "start_date": "2026-10-11",
+   "primary_completion": "2031-10-11",
+   "last_update": "2026-11-02",
+   "url": "https://clinicaltrials.gov/study/NCT07910760"
   },
   {
    "nct": "NCT06959433",
@@ -15049,14 +14881,14 @@
   },
   {
    "nct": "NCT07257718",
-   "title": "The Combined Role of FAPI PET and Liquid Biopsy in the Staging and Clinical Management of Bladder Cancer - FUTURE Trial",
+   "title": "A Phase II, Prospective, Single-center Study of FAPI PET Imaging and Liquid Biopsy in Bladder Cancer",
    "phase": "Phase 2",
    "status": "NOT_YET_RECRUITING",
    "isotope": "",
    "ligand": "FAPI",
    "target": "FAP",
    "drug_class": "Outro",
-   "drug": "FAPI PET/CT and liquid biopsy in patients eligible for radical cystectomy",
+   "drug": "FAPI PET/CT with [68Ga]Ga-BED003",
    "sponsor": "Chiti Arturo",
    "sponsor_class": "OTHER",
    "conditions": [
@@ -15067,16 +14899,90 @@
     "Urotelial"
    ],
    "interventions": [
-    "FAPI PET/CT and liquid biopsy in patients eligible for radical cystectomy",
-    "FAPI PET/CT and liquid biopsy in patients eligible for conservative treatment"
+    "FAPI PET/CT with [68Ga]Ga-BED003",
+    "ctDNA/utDNA liquid biopsy"
    ],
    "enrollment": 262,
    "countries": [],
    "has_brazil": false,
-   "start_date": "2026-09",
+   "start_date": "2026-11",
    "primary_completion": "2027-09",
-   "last_update": "2025-12-02",
+   "last_update": "2026-11-16",
    "url": "https://clinicaltrials.gov/study/NCT07257718"
+  },
+  {
+   "nct": "NCT07941362",
+   "title": "177Lu-ACT319 in FAP Expressing Solid Tumors",
+   "phase": "Phase 1 / Phase 2",
+   "status": "NOT_YET_RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Beta-",
+   "drug": "177Lu-ACT319",
+   "sponsor": "Actithera INC.",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "FAP-expressing Solid Tumors",
+    "Pancreatic Ductal Adenocarcinoma (PDAC)",
+    "Biliary Tract Carcinoma (BTC)"
+   ],
+   "neoplasia": "Pulmão (NSCLC)",
+   "neoplasia_all": [
+    "Pulmão (NSCLC)",
+    "Pulmão (SCLC)",
+    "Colorretal",
+    "Pâncreas",
+    "Sarcoma",
+    "Sólidos avançados"
+   ],
+   "interventions": [
+    "177Lu-ACT319",
+    "177Lu-ACT319",
+    "177Lu-ACT319",
+    "177Lu-ACT319",
+    "[18F]-FAPI-74 for imaging",
+    "177Lu-ACT319 for imaging"
+   ],
+   "enrollment": 182,
+   "countries": [],
+   "has_brazil": false,
+   "start_date": "2026-10-25",
+   "primary_completion": "2029-07-31",
+   "last_update": "2026-11-17",
+   "url": "https://clinicaltrials.gov/study/NCT07941362"
+  },
+  {
+   "nct": "NCT07925242",
+   "title": "FAPI PET in Systemic Sclerosis Interstitial Lung Disease",
+   "phase": "Phase 2",
+   "status": "NOT_YET_RECRUITING",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "FAPI tracer",
+   "sponsor": "University of California, Los Angeles",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Systemic Sclerosis (SSc)",
+    "Scleroderma",
+    "Interstitial Lung Disease With Systemic Sclerosis"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "FAPI tracer"
+   ],
+   "enrollment": 120,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-11",
+   "primary_completion": "2030-06",
+   "last_update": "2026-11-12",
+   "url": "https://clinicaltrials.gov/study/NCT07925242"
   },
   {
    "nct": "NCT07261241",
@@ -15571,39 +15477,6 @@
    "url": "https://clinicaltrials.gov/study/NCT07511504"
   },
   {
-   "nct": "NCT07835906",
-   "title": "68Ga-NYM215 in NENs",
-   "phase": "Phase 1 / Phase 2",
-   "status": "NOT_YET_RECRUITING",
-   "isotope": "",
-   "ligand": "DOTATATE",
-   "target": "SSTR",
-   "drug_class": "Outro",
-   "drug": "68Ga-DOTATATE PET/CT",
-   "sponsor": "Peking Union Medical College Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Neuroendocrine Neoplasms"
-   ],
-   "neoplasia": "NET GEP",
-   "neoplasia_all": [
-    "NET GEP"
-   ],
-   "interventions": [
-    "68Ga-NYM215 PET/CT",
-    "68Ga-DOTATATE PET/CT"
-   ],
-   "enrollment": 40,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2026-09-10",
-   "primary_completion": "2027-09-10",
-   "last_update": "2026-09-23",
-   "url": "https://clinicaltrials.gov/study/NCT07835906"
-  },
-  {
    "nct": "NCT07861217",
    "title": "Paediatric Sarcoma, Hybrid Imaging & FAPI - Raising the Diagnostic Standard for Paediatric Sarcoma Patients, Combining Novel Radiotracer FAPI and Whole-body PET/MRI",
    "phase": "Phase 2",
@@ -15761,41 +15634,42 @@
    "enrollment": 30,
    "countries": [],
    "has_brazil": false,
-   "start_date": "2026-09",
+   "start_date": "2026-11",
    "primary_completion": "2028-09",
-   "last_update": "2026-06-03",
+   "last_update": "2026-11-04",
    "url": "https://clinicaltrials.gov/study/NCT07623460"
   },
   {
-   "nct": "NCT07737925",
-   "title": "LuX: Xaluritamig in Participants With Metastatic Castrate Resistant Prostate Cancer and Suboptimal Response to Lutetium 177 Vipivotide Tetraxetan",
-   "phase": "Phase 2",
+   "nct": "NCT07958717",
+   "title": "A Phase 1-2 Study of Intra-arterial [177Lu]Lu-PSMA-I&T for Progressive High-grade Glioma",
+   "phase": "Phase 1 / Phase 2",
    "status": "NOT_YET_RECRUITING",
    "isotope": "177Lu",
-   "ligand": "PSMA-617",
+   "ligand": "PSMA-I&T",
    "target": "PSMA",
    "drug_class": "Beta-",
-   "drug": "Xaluritamig",
-   "sponsor": "Thomas Jefferson University",
+   "drug": "177Lu-PSMA-I&T",
+   "sponsor": "Dr. S.E.M. Veldhuijzen van Zanten",
    "sponsor_class": "OTHER",
    "conditions": [
-    "Prostate Cancer",
-    "Metastatic Castrate Resistant Prostate Cancer"
+    "Glioma, High Grade"
    ],
-   "neoplasia": "Próstata",
+   "neoplasia": "Glioma/GBM",
    "neoplasia_all": [
-    "Próstata"
+    "Glioma/GBM"
    ],
    "interventions": [
-    "Xaluritamig"
+    "177Lu-PSMA-I&T"
    ],
    "enrollment": 30,
-   "countries": [],
+   "countries": [
+    "Norway"
+   ],
    "has_brazil": false,
-   "start_date": "2026-10",
-   "primary_completion": "2030-10",
-   "last_update": "2026-08-14",
-   "url": "https://clinicaltrials.gov/study/NCT07737925"
+   "start_date": "2026-12-01",
+   "primary_completion": "2028-04-01",
+   "last_update": "2026-11-25",
+   "url": "https://clinicaltrials.gov/study/NCT07958717"
   },
   {
    "nct": "NCT06478875",
@@ -15948,9 +15822,9 @@
     "United States"
    ],
    "has_brazil": false,
-   "start_date": "2026-11-04",
+   "start_date": "2026-12-06",
    "primary_completion": "2032-07-01",
-   "last_update": "2026-10-30",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT06991738"
   },
   {
@@ -16538,9 +16412,9 @@
     "United States"
    ],
    "has_brazil": false,
-   "start_date": "2026-09",
+   "start_date": "2026-12",
    "primary_completion": "2030-05",
-   "last_update": "2026-08-06",
+   "last_update": "2026-11-04",
    "url": "https://clinicaltrials.gov/study/NCT06941480"
   },
   {
@@ -16730,6 +16604,36 @@
    "url": "https://clinicaltrials.gov/study/NCT06079242"
   },
   {
+   "nct": "NCT07942025",
+   "title": "90Y-SIRT as Conversion Therapy for Unresectable Hepatocellular Carcinoma",
+   "phase": "N/A",
+   "status": "NOT_YET_RECRUITING",
+   "isotope": "90Y",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "90Y-SIRT as Conversion Therapy for Unresectable Hepatocellular Carcinoma",
+   "sponsor": "Beijing Tsinghua Chang Gung Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Hepatocellular Carcinoma (HCC)"
+   ],
+   "neoplasia": "CHC",
+   "neoplasia_all": [
+    "CHC"
+   ],
+   "interventions": [],
+   "enrollment": 200,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-12-01",
+   "primary_completion": "2031-12-01",
+   "last_update": "2026-11-17",
+   "url": "https://clinicaltrials.gov/study/NCT07942025"
+  },
+  {
    "nct": "NCT07012707",
    "title": "Rationale and Trial Design of PFB-03 Study: Diagnostic Performance and Clinical Application of 18F-FAPI-PET/CT for Detecting Axillary Lymph Node Metastasis in Breast Cancer Patients After Neoadjuvant Therapy",
    "phase": "N/A",
@@ -16815,7 +16719,7 @@
    "has_brazil": false,
    "start_date": "2027-01",
    "primary_completion": "2028-05",
-   "last_update": "2026-10-30",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT07669727"
   },
   {
@@ -17324,6 +17228,34 @@
    "url": "https://clinicaltrials.gov/study/NCT06937268"
   },
   {
+   "nct": "NCT07945977",
+   "title": "Dosimetry of Organs at Risk for Lutathera Treatment Between Meningioma and Neuroendocrine Tumor",
+   "phase": "N/A",
+   "status": "NOT_YET_RECRUITING",
+   "isotope": "",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Outro",
+   "drug": "Dosimetry of Organs at Risk for Lutathera Treatment Between Meningioma and Neuro",
+   "sponsor": "Central Hospital, Nancy, France",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Meningioma of Brain"
+   ],
+   "neoplasia": "NET GEP",
+   "neoplasia_all": [
+    "NET GEP"
+   ],
+   "interventions": [],
+   "enrollment": 36,
+   "countries": [],
+   "has_brazil": false,
+   "start_date": "2026-11-20",
+   "primary_completion": "2027-02-02",
+   "last_update": "2026-11-18",
+   "url": "https://clinicaltrials.gov/study/NCT07945977"
+  },
+  {
    "nct": "NCT06136377",
    "title": "Evaluation of the Concordance Between Pre-therapy Dosimetry Performed From 68Ga-PSMA-11 Dynamic PET and Post-treatment Dosimetry of 177Lu-PSMA-617 Vectorized Internal Radiotherapy in Patients With Metastatic Prostate Cancer Resistant to Hormonal Castration.",
    "phase": "NA",
@@ -17354,37 +17286,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06136377"
   },
   {
-   "nct": "NCT06634173",
-   "title": "The Diagnostic Value of FAPI PET/CT in Staging of Newly Diagnosed Prostate Cancer",
-   "phase": "NA",
-   "status": "NOT_YET_RECRUITING",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "FAPI PET/CT",
-   "sponsor": "The Netherlands Cancer Institute",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Prostate Cancer",
-    "Prostate Cancer Metastatic"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata"
-   ],
-   "interventions": [
-    "FAPI PET/CT"
-   ],
-   "enrollment": 30,
-   "countries": [],
-   "has_brazil": false,
-   "start_date": "2024-12-01",
-   "primary_completion": "2025-12-01",
-   "last_update": "2024-10-09",
-   "url": "https://clinicaltrials.gov/study/NCT06634173"
-  },
-  {
    "nct": "NCT06720207",
    "title": "Efficacy of 68Ga-Pentixafor PET/MR in Detecting Non-Hodgkin Lymphoma and Multiple Myeloma Lesions",
    "phase": "N/A",
@@ -17413,40 +17314,6 @@
    "primary_completion": "2027-07-31",
    "last_update": "2025-06-27",
    "url": "https://clinicaltrials.gov/study/NCT06720207"
-  },
-  {
-   "nct": "NCT07406126",
-   "title": "Yttrium-90 Radioembolization Neoadjuvant Therapy With Immune Marker Profiling and Dosimetry for Potentially Resectable Patients With Colorectal Liver Metastases",
-   "phase": "N/A",
-   "status": "NOT_YET_RECRUITING",
-   "isotope": "90Y",
-   "ligand": "Microspheres",
-   "target": "Vascular (intra-arterial)",
-   "drug_class": "Beta-",
-   "drug": "Yttrium-90 Radioembolization with standard systemic therapy",
-   "sponsor": "Fernando Gómez Muñoz",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Colorectal Liver Metastases (CRCLM)",
-    "Unresectable Colorectal Liver Metastases"
-   ],
-   "neoplasia": "Metástase hepática",
-   "neoplasia_all": [
-    "Metástase hepática",
-    "Colorretal"
-   ],
-   "interventions": [
-    "Yttrium-90 Radioembolization with standard systemic therapy"
-   ],
-   "enrollment": 30,
-   "countries": [
-    "Spain"
-   ],
-   "has_brazil": false,
-   "start_date": "2026-02",
-   "primary_completion": "2028-07",
-   "last_update": "2026-02-12",
-   "url": "https://clinicaltrials.gov/study/NCT07406126"
   },
   {
    "nct": "NCT07552207",
@@ -17714,6 +17581,39 @@
    "url": "https://clinicaltrials.gov/study/NCT06957782"
   },
   {
+   "nct": "NCT07916376",
+   "title": "Characterizing Tumor Hypoxia With BOLD-MRI to Predict Y-90 Treatment Response",
+   "phase": "NA",
+   "status": "NOT_YET_RECRUITING",
+   "isotope": "90Y",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "Blood oxygen level-dependent (BOLD) magnetic resonance imaging ( MRI)",
+   "sponsor": "UNC Lineberger Comprehensive Cancer Center",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Hepatocellular Carcinoma",
+    "Liver Cancer"
+   ],
+   "neoplasia": "CHC",
+   "neoplasia_all": [
+    "CHC"
+   ],
+   "interventions": [
+    "Blood oxygen level-dependent (BOLD) magnetic resonance imaging ( MRI)"
+   ],
+   "enrollment": 12,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-11",
+   "primary_completion": "2027-12-31",
+   "last_update": "2026-11-04",
+   "url": "https://clinicaltrials.gov/study/NCT07916376"
+  },
+  {
    "nct": "NCT06252610",
    "title": "PET/MRI of Primary Sclerosing Cholangitis",
    "phase": "N/A",
@@ -17872,37 +17772,77 @@
    "url": "https://clinicaltrials.gov/study/NCT07822347"
   },
   {
-   "nct": "NCT06712017",
-   "title": "Observational Study for SIR-Spheres Therapy for the Treatment of HCC Patients in China",
-   "phase": "N/A",
+   "nct": "NCT07920822",
+   "title": "Evaluation of the I-phase Clinical Trial of 177Lu-HX02 Injection in Patients With Advanced Malignant Solid Tumors",
+   "phase": "Phase 1",
    "status": "ENROLLING_BY_INVITATION",
-   "isotope": "90Y",
-   "ligand": "Microspheres",
-   "target": "Vascular (intra-arterial)",
+   "isotope": "177Lu",
+   "ligand": "",
+   "target": "",
    "drug_class": "Beta-",
-   "drug": "Yttrium-90 (Y-90) resin microspheres",
-   "sponsor": "GrandPharma (China) Co., Ltd.",
+   "drug": "177Lu-HX02 injection",
+   "sponsor": "Hexin (Suzhou) Pharmaceutical Technology Co., Ltd",
    "sponsor_class": "INDUSTRY",
    "conditions": [
-    "Hepatocellular Carcinoma (HCC)",
-    "Hepatocellular Carcinoma Non-Resectable"
+    "Soft Tissue Sarcoma",
+    "Non-small Cell Lung Cancer"
    ],
-   "neoplasia": "CHC",
+   "neoplasia": "Pulmão (NSCLC)",
    "neoplasia_all": [
-    "CHC"
+    "Pulmão (NSCLC)",
+    "Pulmão (SCLC)",
+    "Sarcoma",
+    "Sólidos avançados"
    ],
    "interventions": [
-    "Yttrium-90 (Y-90) resin microspheres"
+    "177Lu-HX02 injection"
    ],
-   "enrollment": 100,
+   "enrollment": 12,
    "countries": [
     "China"
    ],
    "has_brazil": false,
-   "start_date": "2024-08-22",
-   "primary_completion": "2024-12-31",
-   "last_update": "2024-12-05",
-   "url": "https://clinicaltrials.gov/study/NCT06712017"
+   "start_date": "2026-01-29",
+   "primary_completion": "2027-03-31",
+   "last_update": "2026-11-06",
+   "url": "https://clinicaltrials.gov/study/NCT07920822"
+  },
+  {
+   "nct": "NCT07942090",
+   "title": "Role of 68Ga-FAPI PET/CT in Patients in Whom 18F-FDG PET/CT Has Been Found to be Questionable or Inconclusive Due to Oncological Pathology",
+   "phase": "NA",
+   "status": "ENROLLING_BY_INVITATION",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "68Ga-FAPI",
+   "sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Lung Cancer Diagnosis",
+    "Head and Neck Cancer (H&N)",
+    "Breast Cancer",
+    "Ovarian Cancer"
+   ],
+   "neoplasia": "Mama",
+   "neoplasia_all": [
+    "Mama",
+    "Cabeça e pescoço",
+    "Ovário"
+   ],
+   "interventions": [
+    "68Ga-FAPI"
+   ],
+   "enrollment": 200,
+   "countries": [
+    "Italy"
+   ],
+   "has_brazil": false,
+   "start_date": "2021-06-03",
+   "primary_completion": "2030-06-03",
+   "last_update": "2026-11-17",
+   "url": "https://clinicaltrials.gov/study/NCT07942090"
   },
   {
    "nct": "NCT06745011",
@@ -18070,36 +18010,6 @@
    "url": "https://clinicaltrials.gov/study/NCT07103863"
   },
   {
-   "nct": "NCT06691464",
-   "title": "FAPI PET/CT to Detect Fibroblast Activity in Non-resolving ARDS",
-   "phase": "N/A",
-   "status": "ENROLLING_BY_INVITATION",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "PET",
-   "sponsor": "University Medical Center Groningen",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "ARDS (Moderate or Severe)"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "PET"
-   ],
-   "enrollment": 20,
-   "countries": [
-    "Netherlands"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-09-01",
-   "primary_completion": "2026-06",
-   "last_update": "2025-04-02",
-   "url": "https://clinicaltrials.gov/study/NCT06691464"
-  },
-  {
    "nct": "NCT04720157",
    "title": "An International Prospective Open-label, Randomized, Phase III Study Comparing 177Lu-PSMA-617 in Combination With Standard of Care (SoC), Versus SoC Alone, in Adult Male Patients With Metastatic Hormone Sensitive Prostate Cancer (mHSPC)",
    "phase": "Phase 3",
@@ -18124,7 +18034,7 @@
     "ARDT",
     "ADT"
    ],
-   "enrollment": 1140,
+   "enrollment": 1144,
    "countries": [
     "Austria",
     "Belgium",
@@ -18149,7 +18059,7 @@
    "has_brazil": false,
    "start_date": "2021-06-09",
    "primary_completion": "2025-01-13",
-   "last_update": "2026-06-08",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT04720157"
   },
   {
@@ -18256,53 +18166,6 @@
    "primary_completion": "2031-03",
    "last_update": "2026-05-07",
    "url": "https://clinicaltrials.gov/study/NCT01398085"
-  },
-  {
-   "nct": "NCT04689828",
-   "title": "177Lu-PSMA-617 vs. Androgen Receptor-Directed Therapy in the Treatment of Progressive Metastatic Castrate Resistant Prostate Cancer",
-   "phase": "Phase 3",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "PSMA-617",
-   "target": "PSMA",
-   "drug_class": "Beta-",
-   "drug": "177Lu-PSMA-617",
-   "sponsor": "Novartis Pharmaceuticals",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Prostatic Neoplasms"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata"
-   ],
-   "interventions": [
-    "177Lu-PSMA-617",
-    "68Ga-PSMA-11",
-    "ARDT"
-   ],
-   "enrollment": 469,
-   "countries": [
-    "Austria",
-    "Belgium",
-    "Canada",
-    "Czechia",
-    "France",
-    "Germany",
-    "Netherlands",
-    "Poland",
-    "Slovakia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "United Kingdom",
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2021-06-15",
-   "primary_completion": "2022-10-02",
-   "last_update": "2026-09-11",
-   "url": "https://clinicaltrials.gov/study/NCT04689828"
   },
   {
    "nct": "NCT04647526",
@@ -18422,39 +18285,6 @@
    "primary_completion": "2024-08-02",
    "last_update": "2026-09-04",
    "url": "https://clinicaltrials.gov/study/NCT05204927"
-  },
-  {
-   "nct": "NCT06235151",
-   "title": "Copper Cu 64 PSMA I&T PET Imaging in Men With Newly Diagnosed Prostate Cancer",
-   "phase": "Phase 3",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "isotope": "",
-   "ligand": "PSMA-I&T",
-   "target": "PSMA",
-   "drug_class": "Outro",
-   "drug": "Copper Cu 64 PSMA I&T",
-   "sponsor": "Curium US LLC",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Prostate Cancer",
-    "Prostate Adenocarcinoma"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata"
-   ],
-   "interventions": [
-    "Copper Cu 64 PSMA I&T"
-   ],
-   "enrollment": 439,
-   "countries": [
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-04-01",
-   "primary_completion": "2026-10",
-   "last_update": "2026-10-27",
-   "url": "https://clinicaltrials.gov/study/NCT06235151"
   },
   {
    "nct": "NCT05477576",
@@ -18641,39 +18471,6 @@
    "url": "https://clinicaltrials.gov/study/NCT03972488"
   },
   {
-   "nct": "NCT05459844",
-   "title": "A Study Comparing Treatment With Lutetium[177Lu] Oxodotreotide Injection to Octreotide LAR in Patients With GEP-NETs",
-   "phase": "Phase 3",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "",
-   "target": "",
-   "drug_class": "Beta-",
-   "drug": "Lutetium[177Lu] Oxodotreotide Injection",
-   "sponsor": "Sinotau Pharmaceutical Group",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Neuroendocrine Tumors"
-   ],
-   "neoplasia": "NET GEP",
-   "neoplasia_all": [
-    "NET GEP"
-   ],
-   "interventions": [
-    "Lutetium[177Lu] Oxodotreotide Injection",
-    "Octreotide LAR"
-   ],
-   "enrollment": 196,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2022-08-31",
-   "primary_completion": "2024-06-26",
-   "last_update": "2025-09-05",
-   "url": "https://clinicaltrials.gov/study/NCT05459844"
-  },
-  {
    "nct": "NCT02665065",
    "title": "Study of Iomab-B vs. Conventional Care in Older Subjects With Active, Relapsed or Refractory Acute Myeloid Leukemia",
    "phase": "Phase 3",
@@ -18775,38 +18572,6 @@
    "primary_completion": "2024-11-11",
    "last_update": "2025-08-13",
    "url": "https://clinicaltrials.gov/study/NCT07119242"
-  },
-  {
-   "nct": "NCT06263244",
-   "title": "Specifying the Anti-inflammatory Effects of Ziltivekimab",
-   "phase": "Phase 3",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "isotope": "",
-   "ligand": "DOTATATE",
-   "target": "SSTR",
-   "drug_class": "Outro",
-   "drug": "Ziltivekimab",
-   "sponsor": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Atherosclerosis",
-    "Inflammation"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [
-    "Ziltivekimab",
-    "Placebo"
-   ],
-   "enrollment": 40,
-   "countries": [
-    "Netherlands"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-05-03",
-   "primary_completion": "2026-09-04",
-   "last_update": "2026-08-06",
-   "url": "https://clinicaltrials.gov/study/NCT06263244"
   },
   {
    "nct": "NCT02754297",
@@ -18986,7 +18751,7 @@
    "has_brazil": false,
    "start_date": "2025-07-03",
    "primary_completion": "2027-07-16",
-   "last_update": "2026-10-09",
+   "last_update": "2026-11-13",
    "url": "https://clinicaltrials.gov/study/NCT07047118"
   },
   {
@@ -19026,7 +18791,7 @@
    "has_brazil": false,
    "start_date": "2019-02-04",
    "primary_completion": "2025-03-31",
-   "last_update": "2026-09-09",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT03317392"
   },
   {
@@ -19249,7 +19014,7 @@
    "has_brazil": false,
    "start_date": "2023-11-03",
    "primary_completion": "2027-06",
-   "last_update": "2026-10-30",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT05063565"
   },
   {
@@ -19294,7 +19059,7 @@
    "has_brazil": false,
    "start_date": "2020-07-29",
    "primary_completion": "2026-07-27",
-   "last_update": "2026-09-28",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT04071223"
   },
   {
@@ -19407,7 +19172,7 @@
    "has_brazil": false,
    "start_date": "2020-10-14",
    "primary_completion": "2027-04-30",
-   "last_update": "2026-10-07",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT04071236"
   },
   {
@@ -19440,7 +19205,7 @@
    "has_brazil": false,
    "start_date": "2025-02-26",
    "primary_completion": "2027-05",
-   "last_update": "2026-10-06",
+   "last_update": "2026-11-06",
    "url": "https://clinicaltrials.gov/study/NCT06909825"
   },
   {
@@ -19509,12 +19274,12 @@
    "has_brazil": false,
    "start_date": "2020-08-04",
    "primary_completion": "2027-06-30",
-   "last_update": "2026-09-18",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT04090398"
   },
   {
    "nct": "NCT05153772",
-   "title": "Targeted Alpha-emitter Therapy of PRRT Naïve and Previous PRRT Neuroendocrine Tumor Patients",
+   "title": "Targeted Alpha-emitter Therapy of Peptide Receptor Radionuclide Therapy (PRRT) Naïve and Previous PRRT Neuroendocrine Tumor Patients",
    "phase": "Phase 2",
    "status": "ACTIVE_NOT_RECRUITING",
    "isotope": "212Pb",
@@ -19522,7 +19287,7 @@
    "target": "",
    "drug_class": "Alfa",
    "drug": "AlphaMedix",
-   "sponsor": "Orano Med LLC",
+   "sponsor": "Orano Med Theranostics, SAS",
    "sponsor_class": "INDUSTRY",
    "conditions": [
     "Neuroendocrine Tumors"
@@ -19541,7 +19306,7 @@
    "has_brazil": false,
    "start_date": "2021-12-21",
    "primary_completion": "2025-04-14",
-   "last_update": "2026-04-15",
+   "last_update": "2026-11-24",
    "url": "https://clinicaltrials.gov/study/NCT05153772"
   },
   {
@@ -19745,7 +19510,7 @@
    "has_brazil": false,
    "start_date": "2009-06",
    "primary_completion": "2022-02-10",
-   "last_update": "2026-04-08",
+   "last_update": "2026-11-05",
    "url": "https://clinicaltrials.gov/study/NCT00859781"
   },
   {
@@ -19970,7 +19735,7 @@
    "has_brazil": false,
    "start_date": "2021-09-21",
    "primary_completion": "2029-12-21",
-   "last_update": "2026-10-05",
+   "last_update": "2026-11-27",
    "url": "https://clinicaltrials.gov/study/NCT04561492"
   },
   {
@@ -20159,8 +19924,41 @@
    "has_brazil": false,
    "start_date": "2014-08-14",
    "primary_completion": "2021-08-25",
-   "last_update": "2026-08-28",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT02152995"
+  },
+  {
+   "nct": "NCT06375915",
+   "title": "Precision Medicine in Patients With Unresectable CholAngiocarcinoma: RadioEmbolization and Combined Biological Therapy",
+   "phase": "Phase 2",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "isotope": "90Y",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "radioembolization with Y-90",
+   "sponsor": "Francesco De Cobelli",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Intrahepatic Cholangiocarcinoma"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "radioembolization with Y-90",
+    "Durvalumab",
+    "Cisplatin",
+    "Gemcitabine"
+   ],
+   "enrollment": 33,
+   "countries": [
+    "Italy"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-04-30",
+   "primary_completion": "2027-05-30",
+   "last_update": "2026-11-27",
+   "url": "https://clinicaltrials.gov/study/NCT06375915"
   },
   {
    "nct": "NCT03971461",
@@ -20189,7 +19987,7 @@
    "has_brazil": false,
    "start_date": "2019-05-15",
    "primary_completion": "2025-04-18",
-   "last_update": "2026-09-29",
+   "last_update": "2026-11-17",
    "url": "https://clinicaltrials.gov/study/NCT03971461"
   },
   {
@@ -20296,8 +20094,8 @@
    ],
    "has_brazil": false,
    "start_date": "2018-11-21",
-   "primary_completion": "2026-12-31",
-   "last_update": "2026-06-03",
+   "primary_completion": "2027-12-31",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT03344211"
   },
   {
@@ -20328,8 +20126,8 @@
    ],
    "has_brazil": false,
    "start_date": "2024-04-26",
-   "primary_completion": "2025-06-30",
-   "last_update": "2025-05-21",
+   "primary_completion": "2026-12",
+   "last_update": "2026-11-27",
    "url": "https://clinicaltrials.gov/study/NCT06383052"
   },
   {
@@ -20469,8 +20267,8 @@
    ],
    "has_brazil": false,
    "start_date": "2024-04-04",
-   "primary_completion": "2026-12-14",
-   "last_update": "2026-07-10",
+   "primary_completion": "2026-11-06",
+   "last_update": "2026-11-09",
    "url": "https://clinicaltrials.gov/study/NCT06004661"
   },
   {
@@ -20502,38 +20300,6 @@
    "primary_completion": "2027-10-22",
    "last_update": "2026-07-29",
    "url": "https://clinicaltrials.gov/study/NCT06356922"
-  },
-  {
-   "nct": "NCT04430192",
-   "title": "Dosimetry, Safety and Potential Benefit of 177Lu-PSMA-617 Prior to Prostatectomy",
-   "phase": "Phase 1 / Phase 2",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "PSMA-617",
-   "target": "PSMA",
-   "drug_class": "Beta-",
-   "drug": "177Lu-PSMA-617",
-   "sponsor": "Peter MacCallum Cancer Centre, Australia",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Prostatic Neoplasms"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata"
-   ],
-   "interventions": [
-    "177Lu-PSMA-617"
-   ],
-   "enrollment": 20,
-   "countries": [
-    "Australia"
-   ],
-   "has_brazil": false,
-   "start_date": "2020-08-06",
-   "primary_completion": "2022-12-22",
-   "last_update": "2024-11-08",
-   "url": "https://clinicaltrials.gov/study/NCT04430192"
   },
   {
    "nct": "NCT05214820",
@@ -20785,8 +20551,8 @@
    ],
    "has_brazil": false,
    "start_date": "2025-09-11",
-   "primary_completion": "2026-10-15",
-   "last_update": "2026-10-21",
+   "primary_completion": "2026-11-17",
+   "last_update": "2026-11-12",
    "url": "https://clinicaltrials.gov/study/NCT06894511"
   },
   {
@@ -20857,7 +20623,7 @@
    "has_brazil": false,
    "start_date": "2020-11-12",
    "primary_completion": "2026-12-08",
-   "last_update": "2026-09-28",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT04644770"
   },
   {
@@ -21001,7 +20767,7 @@
    "has_brazil": false,
    "start_date": "2023-09-20",
    "primary_completion": "2027-06-08",
-   "last_update": "2026-10-16",
+   "last_update": "2026-11-30",
    "url": "https://clinicaltrials.gov/study/NCT06052306"
   },
   {
@@ -21145,6 +20911,83 @@
    "primary_completion": "2025-06-01",
    "last_update": "2026-08-19",
    "url": "https://clinicaltrials.gov/study/NCT04506567"
+  },
+  {
+   "nct": "NCT05283330",
+   "title": "Safety and Tolerability of ²¹²Pb-DOTAM-GRPR1 in Adult Subjects With Recurrent or Metastatic GRPR-expressing Tumors",
+   "phase": "Phase 1",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "isotope": "212Pb",
+   "ligand": "GRPR/NeoB",
+   "target": "GRPR",
+   "drug_class": "Alfa",
+   "drug": "²¹²Pb-DOTAM-GRPR1",
+   "sponsor": "Orano Med Theranostics, SAS",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Cervical Cancer",
+    "Breast Cancer",
+    "Colon Cancer",
+    "NSCLC",
+    "mCRPC (Metastatic Castration-resistant Prostate Cancer)",
+    "Glioblastoma",
+    "Nonsmall Cell Lung Cancer"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata",
+    "Mama",
+    "Pulmão (NSCLC)",
+    "Pulmão (SCLC)",
+    "Colorretal",
+    "Glioma/GBM"
+   ],
+   "interventions": [
+    "²¹²Pb-DOTAM-GRPR1"
+   ],
+   "enrollment": 48,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2022-12-22",
+   "primary_completion": "2027-01",
+   "last_update": "2026-11-19",
+   "url": "https://clinicaltrials.gov/study/NCT05283330"
+  },
+  {
+   "nct": "NCT07156565",
+   "title": "Actinium Therapy for Late-stage Aggressive Sarcomas",
+   "phase": "Phase 1",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "isotope": "225Ac",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Alfa",
+   "drug": "[Ac 225]RTX-2358",
+   "sponsor": "Ratio Therapeutics, Inc.",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Advanced Soft Tissue Sarcoma"
+   ],
+   "neoplasia": "Sarcoma",
+   "neoplasia_all": [
+    "Sarcoma"
+   ],
+   "interventions": [
+    "[Ac 225]RTX-2358",
+    "[Cu64]LNTH-1363S"
+   ],
+   "enrollment": 48,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2025-11-12",
+   "primary_completion": "2028-01",
+   "last_update": "2026-11-09",
+   "url": "https://clinicaltrials.gov/study/NCT07156565"
   },
   {
    "nct": "NCT02914405",
@@ -21321,7 +21164,7 @@
    "has_brazil": false,
    "start_date": "2023-11-07",
    "primary_completion": "2031-03-04",
-   "last_update": "2026-09-11",
+   "last_update": "2026-11-27",
    "url": "https://clinicaltrials.gov/study/NCT05983198"
   },
   {
@@ -21358,50 +21201,8 @@
    "has_brazil": false,
    "start_date": "2020-07-20",
    "primary_completion": "2024-09-17",
-   "last_update": "2026-09-18",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT04234568"
-  },
-  {
-   "nct": "NCT06379217",
-   "title": "NEPC Study: An Exploratory Safety and Efficacy Study With PSMA, SSTR2 and GRPR Targeted Radioligand Therapy in Metastatic Neuroendocrine Prostate Cancer.",
-   "phase": "Phase 1",
-   "status": "ACTIVE_NOT_RECRUITING",
-   "isotope": "177Lu",
-   "ligand": "PSMA-617",
-   "target": "PSMA",
-   "drug_class": "Beta-",
-   "drug": "[177Lu]Lu-PSMA-617",
-   "sponsor": "Novartis Pharmaceuticals",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Metastatic Neuroendocrine Prostate Cancer"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata",
-    "NET GEP"
-   ],
-   "interventions": [
-    "[68Ga]Ga-PSMA-11",
-    "[68Ga]GA-DOTA-TATE",
-    "[68Ga]Ga-NeoB",
-    "[177Lu]Lu-PSMA-617",
-    "[177Lu]Lu-DOTA-TATE",
-    "[177Lu]Lu-NeoB"
-   ],
-   "enrollment": 31,
-   "countries": [
-    "France",
-    "Germany",
-    "Spain",
-    "United Kingdom",
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2024-07-29",
-   "primary_completion": "2026-10-09",
-   "last_update": "2026-10-15",
-   "url": "https://clinicaltrials.gov/study/NCT06379217"
   },
   {
    "nct": "NCT03335670",
@@ -21505,6 +21306,44 @@
    "url": "https://clinicaltrials.gov/study/NCT04665947"
   },
   {
+   "nct": "NCT05093335",
+   "title": "In-Human CXCR4 Imaging of Hematologic and Solid Tumors Using [68Ga]-Pentixafor-PET",
+   "phase": "EARLY_Phase 1",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "isotope": "",
+   "ligand": "CXCR4",
+   "target": "CXCR4",
+   "drug_class": "Outro",
+   "drug": "[68Ga]-Pentixafor",
+   "sponsor": "Memorial Sloan Kettering Cancer Center",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Non-Hodgkin Lymphoma",
+    "Multiple Myeloma",
+    "Histiocytic Neoplasms",
+    "Erdheim-Chester Disease",
+    "Rosai-Dorfman Disease"
+   ],
+   "neoplasia": "Linfoma",
+   "neoplasia_all": [
+    "Linfoma",
+    "Mieloma",
+    "Sólidos avançados"
+   ],
+   "interventions": [
+    "[68Ga]-Pentixafor"
+   ],
+   "enrollment": 30,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2021-10-01",
+   "primary_completion": "2027-10",
+   "last_update": "2026-11-13",
+   "url": "https://clinicaltrials.gov/study/NCT05093335"
+  },
+  {
    "nct": "NCT05365802",
    "title": "FAPI PET for Lung Fibrosis",
    "phase": "EARLY_Phase 1",
@@ -21576,7 +21415,7 @@
    "has_brazil": false,
    "start_date": "2021-07-22",
    "primary_completion": "2026-12-30",
-   "last_update": "2026-06-15",
+   "last_update": "2026-11-18",
    "url": "https://clinicaltrials.gov/study/NCT04750954"
   },
   {
@@ -21696,7 +21535,7 @@
    "has_brazil": false,
    "start_date": "2020-08-27",
    "primary_completion": "2025-06-24",
-   "last_update": "2026-02-05",
+   "last_update": "2026-11-06",
    "url": "https://clinicaltrials.gov/study/NCT04459273"
   },
   {
@@ -21910,8 +21749,8 @@
    ],
    "has_brazil": false,
    "start_date": "2023-04-21",
-   "primary_completion": "2026-10-01",
-   "last_update": "2026-08-13",
+   "primary_completion": "2027-10-01",
+   "last_update": "2026-11-09",
    "url": "https://clinicaltrials.gov/study/NCT05701488"
   },
   {
@@ -21982,8 +21821,8 @@
    ],
    "has_brazil": false,
    "start_date": "2022-07-21",
-   "primary_completion": "2027-03-31",
-   "last_update": "2026-04-03",
+   "primary_completion": "2026-02-07",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT05496686"
   },
   {
@@ -22716,6 +22555,38 @@
    "url": "https://clinicaltrials.gov/study/NCT05953337"
   },
   {
+   "nct": "NCT01763554",
+   "title": "Review of Medical Records of Patients Who Have Been Treated With Lutetium at the Cross Cancer Institute Between January 2010 and April 30, 2014",
+   "phase": "N/A",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "isotope": "177Lu",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Beta-",
+   "drug": "Lu-177 DOTA-TATE",
+   "sponsor": "AHS Cancer Control Alberta",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Neuroendocrine Tumors, NET"
+   ],
+   "neoplasia": "NET GEP",
+   "neoplasia_all": [
+    "NET GEP"
+   ],
+   "interventions": [
+    "Lu-177 DOTA-TATE"
+   ],
+   "enrollment": 115,
+   "countries": [
+    "Canada"
+   ],
+   "has_brazil": false,
+   "start_date": "2012-08",
+   "primary_completion": "2027-12",
+   "last_update": "2026-11-03",
+   "url": "https://clinicaltrials.gov/study/NCT01763554"
+  },
+  {
    "nct": "NCT04390724",
    "title": "Optimizing Y90 Therapy for Radiation Lobectomy",
    "phase": "N/A",
@@ -22748,8 +22619,8 @@
    ],
    "has_brazil": false,
    "start_date": "2020-07-17",
-   "primary_completion": "2026-11-27",
-   "last_update": "2026-09-16",
+   "primary_completion": "2027-11-27",
+   "last_update": "2026-11-12",
    "url": "https://clinicaltrials.gov/study/NCT04390724"
   },
   {
@@ -22891,8 +22762,8 @@
    ],
    "has_brazil": false,
    "start_date": "2019-10-10",
-   "primary_completion": "2026-09-30",
-   "last_update": "2026-05-22",
+   "primary_completion": "2028-09-30",
+   "last_update": "2026-11-24",
    "url": "https://clinicaltrials.gov/study/NCT03896646"
   },
   {
@@ -22957,7 +22828,7 @@
    "has_brazil": false,
    "start_date": "2024-04-15",
    "primary_completion": "2028-01",
-   "last_update": "2026-10-30",
+   "last_update": "2026-11-25",
    "url": "https://clinicaltrials.gov/study/NCT06192758"
   },
   {
@@ -22988,8 +22859,8 @@
    ],
    "has_brazil": false,
    "start_date": "2024-09-25",
-   "primary_completion": "2026-09-25",
-   "last_update": "2026-09-28",
+   "primary_completion": "2027-09-25",
+   "last_update": "2026-11-02",
    "url": "https://clinicaltrials.gov/study/NCT05956093"
   },
   {
@@ -23021,6 +22892,37 @@
    "primary_completion": "2026-12-31",
    "last_update": "2026-08-13",
    "url": "https://clinicaltrials.gov/study/NCT06618300"
+  },
+  {
+   "nct": "NCT07917858",
+   "title": "Whole-Body ⁶⁸Ga-FAPI PET/CT in Cavernous Sinus Syndrome: A Prospective Comparison With ¹⁸F-FDG PET/CT",
+   "phase": "N/A",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "FDG-PET",
+   "sponsor": "Post Graduate Institute of Medical Education and Research, Chandigarh",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Cavernous Sinus Syndrome"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "FAPI tracer",
+    "FDG-PET"
+   ],
+   "enrollment": 21,
+   "countries": [
+    "India"
+   ],
+   "has_brazil": false,
+   "start_date": "2025-06-01",
+   "primary_completion": "2026-06-30",
+   "last_update": "2026-11-05",
+   "url": "https://clinicaltrials.gov/study/NCT07917858"
   },
   {
    "nct": "NCT05743842",
@@ -23491,6 +23393,86 @@
    "primary_completion": "2016-04",
    "last_update": "2017-01-16",
    "url": "https://clinicaltrials.gov/study/NCT01482442"
+  },
+  {
+   "nct": "NCT04689828",
+   "title": "177Lu-PSMA-617 vs. Androgen Receptor-Directed Therapy in the Treatment of Progressive Metastatic Castrate Resistant Prostate Cancer",
+   "phase": "Phase 3",
+   "status": "COMPLETED",
+   "isotope": "177Lu",
+   "ligand": "PSMA-617",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "177Lu-PSMA-617",
+   "sponsor": "Novartis Pharmaceuticals",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Prostatic Neoplasms"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "177Lu-PSMA-617",
+    "68Ga-PSMA-11",
+    "ARDT"
+   ],
+   "enrollment": 469,
+   "countries": [
+    "Austria",
+    "Belgium",
+    "Canada",
+    "Czechia",
+    "France",
+    "Germany",
+    "Netherlands",
+    "Poland",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2021-06-15",
+   "primary_completion": "2022-10-02",
+   "last_update": "2026-11-04",
+   "url": "https://clinicaltrials.gov/study/NCT04689828"
+  },
+  {
+   "nct": "NCT06235151",
+   "title": "Copper Cu 64 PSMA I&T PET Imaging in Men With Newly Diagnosed Prostate Cancer",
+   "phase": "Phase 3",
+   "status": "COMPLETED",
+   "isotope": "",
+   "ligand": "PSMA-I&T",
+   "target": "PSMA",
+   "drug_class": "Outro",
+   "drug": "Copper Cu 64 PSMA I&T",
+   "sponsor": "Curium US LLC",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Prostate Cancer",
+    "Prostate Adenocarcinoma"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "Copper Cu 64 PSMA I&T"
+   ],
+   "enrollment": 443,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-04-01",
+   "primary_completion": "2026-10-30",
+   "last_update": "2026-11-19",
+   "url": "https://clinicaltrials.gov/study/NCT06235151"
   },
   {
    "nct": "NCT00185393",
@@ -23985,6 +23967,39 @@
    "url": "https://clinicaltrials.gov/study/NCT00002503"
   },
   {
+   "nct": "NCT05459844",
+   "title": "A Study Comparing Treatment With Lutetium[177Lu] Oxodotreotide Injection to Octreotide LAR in Patients With GEP-NETs",
+   "phase": "Phase 3",
+   "status": "COMPLETED",
+   "isotope": "177Lu",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "Lutetium[177Lu] Oxodotreotide Injection",
+   "sponsor": "Sinotau Pharmaceutical Group",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Neuroendocrine Tumors"
+   ],
+   "neoplasia": "NET GEP",
+   "neoplasia_all": [
+    "NET GEP"
+   ],
+   "interventions": [
+    "Lutetium[177Lu] Oxodotreotide Injection",
+    "Octreotide LAR"
+   ],
+   "enrollment": 196,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2022-08-31",
+   "primary_completion": "2025-06-26",
+   "last_update": "2026-11-13",
+   "url": "https://clinicaltrials.gov/study/NCT05459844"
+  },
+  {
    "nct": "NCT05547386",
    "title": "68Ga-PSMA-11 PET/CT Screening Prior to 177Lu-PSMA-617 Therapy for Patients With Metastatic Castrate Resistant Prostate Cancer",
    "phase": "Phase 3",
@@ -24442,6 +24457,38 @@
    "primary_completion": "2023-12-13",
    "last_update": "2025-05-15",
    "url": "https://clinicaltrials.gov/study/NCT02840149"
+  },
+  {
+   "nct": "NCT06263244",
+   "title": "Specifying the Anti-inflammatory Effects of Ziltivekimab",
+   "phase": "Phase 3",
+   "status": "COMPLETED",
+   "isotope": "",
+   "ligand": "DOTATATE",
+   "target": "SSTR",
+   "drug_class": "Outro",
+   "drug": "Ziltivekimab",
+   "sponsor": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Atherosclerosis",
+    "Inflammation"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "Ziltivekimab",
+    "Placebo"
+   ],
+   "enrollment": 40,
+   "countries": [
+    "Netherlands"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-05-03",
+   "primary_completion": "2026-10-30",
+   "last_update": "2026-11-06",
+   "url": "https://clinicaltrials.gov/study/NCT06263244"
   },
   {
    "nct": "NCT01842165",
@@ -31899,9 +31946,9 @@
     "United States"
    ],
    "has_brazil": false,
-   "start_date": "2005-02-11",
+   "start_date": "2005-06-13",
    "primary_completion": "2018-02-07",
-   "last_update": "2019-03-28",
+   "last_update": "2026-11-03",
    "url": "https://clinicaltrials.gov/study/NCT00645710"
   },
   {
@@ -37925,6 +37972,39 @@
    "url": "https://clinicaltrials.gov/study/NCT06359821"
   },
   {
+   "nct": "NCT07229768",
+   "title": "Clinical Study of 177Lu-CTR-FAPI In the Treatment of Patients With Advanced, Metastatic Solid Tumors",
+   "phase": "EARLY_Phase 1",
+   "status": "COMPLETED",
+   "isotope": "177Lu",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Beta-",
+   "drug": "177Lu-CTR-FAPI",
+   "sponsor": "Yan Xing",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Pancreatic Cancer"
+   ],
+   "neoplasia": "Pâncreas",
+   "neoplasia_all": [
+    "Pâncreas",
+    "Sólidos avançados"
+   ],
+   "interventions": [
+    "177Lu-CTR-FAPI"
+   ],
+   "enrollment": 4,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2025-10-15",
+   "primary_completion": "2026-10-10",
+   "last_update": "2026-11-18",
+   "url": "https://clinicaltrials.gov/study/NCT07229768"
+  },
+  {
    "nct": "NCT01205022",
    "title": "Radiolabeled Monoclonal Antibody Therapy, Combination Chemotherapy, and Bevacizumab in Treating Patients With Metastatic Colorectal Cancer",
    "phase": "Phase 1",
@@ -38310,6 +38390,38 @@
    "primary_completion": "2025-02-28",
    "last_update": "2026-03-04",
    "url": "https://clinicaltrials.gov/study/NCT07450157"
+  },
+  {
+   "nct": "NCT07964866",
+   "title": "Long-Term Outcomes After Radioactive Iodine Treatment for Graves Disease",
+   "phase": "N/A",
+   "status": "COMPLETED",
+   "isotope": "131I",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "No intervention (observational study)",
+   "sponsor": "Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Graves Disease"
+   ],
+   "neoplasia": "Tireoide",
+   "neoplasia_all": [
+    "Tireoide"
+   ],
+   "interventions": [
+    "No intervention (observational study)"
+   ],
+   "enrollment": 4500,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2026-07-01",
+   "primary_completion": "2026-10-01",
+   "last_update": "2026-11-30",
+   "url": "https://clinicaltrials.gov/study/NCT07964866"
   },
   {
    "nct": "NCT04281147",
@@ -41615,6 +41727,34 @@
    "url": "https://clinicaltrials.gov/study/NCT05756608"
   },
   {
+   "nct": "NCT05824962",
+   "title": "A Non-invasive Diagnostic Model for Intestinal Fibrosis in Crohn's Disease Based on 18F-FAPI PET Imaging",
+   "phase": "N/A",
+   "status": "COMPLETED",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "A Non-invasive Diagnostic Model for Intestinal Fibrosis in Crohn's Disease Based",
+   "sponsor": "Xiao Chen",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Crohn Disease"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [],
+   "enrollment": 50,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-01-01",
+   "primary_completion": "2025-05-31",
+   "last_update": "2026-12-01",
+   "url": "https://clinicaltrials.gov/study/NCT05824962"
+  },
+  {
    "nct": "NCT01150318",
    "title": "Testicular Function After Iodine 131 Therapy in Papillary Carcinoma Patients",
    "phase": "NA",
@@ -42798,6 +42938,44 @@
    "primary_completion": "2015-08",
    "last_update": "2017-03-22",
    "url": "https://clinicaltrials.gov/study/NCT01253148"
+  },
+  {
+   "nct": "NCT06242119",
+   "title": "Clinical Application of the J-PET Scanner Prototype",
+   "phase": "N/A",
+   "status": "COMPLETED",
+   "isotope": "",
+   "ligand": "PSMA-other",
+   "target": "PSMA",
+   "drug_class": "Outro",
+   "drug": "J-PET scan",
+   "sponsor": "Jagiellonian University",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Prostate Cancer",
+    "Prostatic Hyperplasia",
+    "Prostatic Neoplasms",
+    "Prostate Cancer Metastatic",
+    "Neuroendocrine Tumors",
+    "Neuroendocrine Carcinoma"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata",
+    "NET GEP"
+   ],
+   "interventions": [
+    "J-PET scan"
+   ],
+   "enrollment": 25,
+   "countries": [
+    "Poland"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-03-07",
+   "primary_completion": "2024-08-31",
+   "last_update": "2026-11-20",
+   "url": "https://clinicaltrials.gov/study/NCT06242119"
   },
   {
    "nct": "NCT06460467",
@@ -47452,6 +47630,45 @@
    "url": "https://clinicaltrials.gov/study/NCT04167618"
   },
   {
+   "nct": "NCT05668962",
+   "title": "Restor. I-131 Upt. + Selpercatinib in RET F-P RAI-R TC",
+   "phase": "Phase 2",
+   "status": "TERMINATED",
+   "isotope": "131I",
+   "ligand": "",
+   "target": "",
+   "drug_class": "Beta-",
+   "drug": "Sodium Iodine I-131",
+   "sponsor": "Massachusetts General Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Thyroid Cancer",
+    "Thyroid Carcinoma",
+    "Metastatic Thyroid Cancer",
+    "Follicular Thyroid Cancer",
+    "Unresectable Thyroid Gland Carcinoma",
+    "Papillary Thyroid Cancer"
+   ],
+   "neoplasia": "Tireoide",
+   "neoplasia_all": [
+    "Tireoide"
+   ],
+   "interventions": [
+    "Selpercatinib",
+    "Sodium Iodine I-131",
+    "rhTSH"
+   ],
+   "enrollment": 2,
+   "countries": [
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-03-01",
+   "primary_completion": "2026-01-13",
+   "last_update": "2026-11-18",
+   "url": "https://clinicaltrials.gov/study/NCT05668962"
+  },
+  {
    "nct": "NCT06939036",
    "title": "Study of 225Ac-SS0110 in Subjects With ES-SCLC or MCC (SANTANA-225 )",
    "phase": "Phase 1 / Phase 2",
@@ -47801,7 +48018,7 @@
    "has_brazil": false,
    "start_date": "2025-02-10",
    "primary_completion": "2025-11-16",
-   "last_update": "2026-01-22",
+   "last_update": "2026-12-01",
    "url": "https://clinicaltrials.gov/study/NCT06322576"
   },
   {
@@ -48026,6 +48243,48 @@
    "primary_completion": "2005-03",
    "last_update": "2013-01-17",
    "url": "https://clinicaltrials.gov/study/NCT00036855"
+  },
+  {
+   "nct": "NCT06379217",
+   "title": "NEPC Study: An Exploratory Safety and Efficacy Study With PSMA, SSTR2 and GRPR Targeted Radioligand Therapy in Metastatic Neuroendocrine Prostate Cancer.",
+   "phase": "Phase 1",
+   "status": "TERMINATED",
+   "isotope": "177Lu",
+   "ligand": "PSMA-617",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "[177Lu]Lu-PSMA-617",
+   "sponsor": "Novartis Pharmaceuticals",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Metastatic Neuroendocrine Prostate Cancer"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata",
+    "NET GEP"
+   ],
+   "interventions": [
+    "[68Ga]Ga-PSMA-11",
+    "[68Ga]GA-DOTA-TATE",
+    "[68Ga]Ga-NeoB",
+    "[177Lu]Lu-PSMA-617",
+    "[177Lu]Lu-DOTA-TATE",
+    "[177Lu]Lu-NeoB"
+   ],
+   "enrollment": 31,
+   "countries": [
+    "France",
+    "Germany",
+    "Spain",
+    "United Kingdom",
+    "United States"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-07-29",
+   "primary_completion": "2026-10-16",
+   "last_update": "2026-11-17",
+   "url": "https://clinicaltrials.gov/study/NCT06379217"
   },
   {
    "nct": "NCT00041691",
@@ -50140,6 +50399,36 @@
    "primary_completion": "2009-10",
    "last_update": "2018-07-18",
    "url": "https://clinicaltrials.gov/study/NCT00416949"
+  },
+  {
+   "nct": "NCT06635993",
+   "title": "Accuracy of 68Ga-Pentixafor PET/CT for Subtypting Diagnosis in Patients With Primary Aldosteronism Concurrent With Autonomous Cortisol Secretion",
+   "phase": "N/A",
+   "status": "TERMINATED",
+   "isotope": "",
+   "ligand": "CXCR4",
+   "target": "CXCR4",
+   "drug_class": "Outro",
+   "drug": "68Ga-Pentixafor PET/CT",
+   "sponsor": "Qifu Li",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Primary Aldosteronism Concurrent With Autonomous Cortisol Secretion"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "68Ga-Pentixafor PET/CT"
+   ],
+   "enrollment": 9,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-07-01",
+   "primary_completion": "2024-07-31",
+   "last_update": "2026-11-12",
+   "url": "https://clinicaltrials.gov/study/NCT06635993"
   },
   {
    "nct": "NCT02446925",
@@ -53374,42 +53663,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06200103"
   },
   {
-   "nct": "NCT05663710",
-   "title": "Phase 1b/2 Study of Combination 177Lu Girentuximab Plus Cabozantinib and Nivolumab in Treatment naïve Patients With Advanced Clear Cell RCC",
-   "phase": "Phase 1 / Phase 2",
-   "status": "SUSPENDED",
-   "isotope": "177Lu",
-   "ligand": "CAIX",
-   "target": "CAIX",
-   "drug_class": "Beta-",
-   "drug": "177Lu girentuximab",
-   "sponsor": "M.D. Anderson Cancer Center",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Advanced Cancer",
-    "Clear Cell Renal Cell Carcinoma"
-   ],
-   "neoplasia": "Renal (ccRCC)",
-   "neoplasia_all": [
-    "Renal (ccRCC)"
-   ],
-   "interventions": [
-    "177Lu girentuximab",
-    "Nivolumab",
-    "Cabozantinib",
-    "ArabinoFuranosylGuanine [18F]F-AraG"
-   ],
-   "enrollment": 100,
-   "countries": [
-    "United States"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-06-30",
-   "primary_completion": "2027-10-30",
-   "last_update": "2026-10-08",
-   "url": "https://clinicaltrials.gov/study/NCT05663710"
-  },
-  {
    "nct": "NCT05198479",
    "title": "Phase II 177Lu-DOTATATE Study in Metastatic NPC With a Safety Run-in",
    "phase": "Phase 2",
@@ -53572,9 +53825,9 @@
     "United States"
    ],
    "has_brazil": false,
-   "start_date": "2026-09-03",
+   "start_date": "2026-12-02",
    "primary_completion": "2027-12-31",
-   "last_update": "2026-09-09",
+   "last_update": "2026-11-23",
    "url": "https://clinicaltrials.gov/study/NCT06888323"
   },
   {
@@ -54469,6 +54722,37 @@
    "url": "https://clinicaltrials.gov/study/NCT05227482"
   },
   {
+   "nct": "NCT06773663",
+   "title": "Application of Al18F-NOTA-Pentixafor PET/CT for Primary Aldosteronism",
+   "phase": "Phase 1 / Phase 2",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "CXCR4",
+   "target": "CXCR4",
+   "drug_class": "Outro",
+   "drug": "Al18F-NOTA-Pentixafor PET/CT",
+   "sponsor": "Peking Union Medical College Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Primary Aldosteronism",
+    "Primary Aldosteronism Due to Aldosterone Producing Adenoma"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "Al18F-NOTA-Pentixafor PET/CT"
+   ],
+   "enrollment": 150,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-12-30",
+   "primary_completion": "2026-05-30",
+   "last_update": "2025-02-26",
+   "url": "https://clinicaltrials.gov/study/NCT06773663"
+  },
+  {
    "nct": "NCT04469127",
    "title": "A Phase I/II Multicenter, Open-Label Study of Lu-177-DOTAGA-IAC, for the Treatment of Angiogenic Breast Cancer Patients.",
    "phase": "Phase 1 / Phase 2",
@@ -55227,39 +55511,6 @@
    "url": "https://clinicaltrials.gov/study/NCT03867682"
   },
   {
-   "nct": "NCT06081686",
-   "title": "Study of [177Lu] Lu-XT033 Injection in Patients With Metastatic Prostate Cancer",
-   "phase": "Phase 1 / Phase 2",
-   "status": "UNKNOWN",
-   "isotope": "177Lu",
-   "ligand": "",
-   "target": "",
-   "drug_class": "Beta-",
-   "drug": "Phase I:[177Lu]Lu-XT033 Injection",
-   "sponsor": "Sinotau Pharmaceutical Group",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Prostate Cancer"
-   ],
-   "neoplasia": "Próstata",
-   "neoplasia_all": [
-    "Próstata"
-   ],
-   "interventions": [
-    "Phase I:[177Lu]Lu-XT033 Injection",
-    "Phase II:[177Lu]Lu-XT033 Injection"
-   ],
-   "enrollment": 32,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-09-13",
-   "primary_completion": "2025-12",
-   "last_update": "2024-05-03",
-   "url": "https://clinicaltrials.gov/study/NCT06081686"
-  },
-  {
    "nct": "NCT04188587",
    "title": "177Lu-PSMA-I＆T PSMA Radioligand Therapy in Metastatic Castration-Resistant Prostate Cancer",
    "phase": "Phase 2",
@@ -55854,6 +56105,38 @@
    "url": "https://clinicaltrials.gov/study/NCT04300673"
   },
   {
+   "nct": "NCT04430192",
+   "title": "Dosimetry, Safety and Potential Benefit of 177Lu-PSMA-617 Prior to Prostatectomy",
+   "phase": "Phase 1 / Phase 2",
+   "status": "UNKNOWN",
+   "isotope": "177Lu",
+   "ligand": "PSMA-617",
+   "target": "PSMA",
+   "drug_class": "Beta-",
+   "drug": "177Lu-PSMA-617",
+   "sponsor": "Peter MacCallum Cancer Centre, Australia",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Prostatic Neoplasms"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "177Lu-PSMA-617"
+   ],
+   "enrollment": 20,
+   "countries": [
+    "Australia"
+   ],
+   "has_brazil": false,
+   "start_date": "2020-08-06",
+   "primary_completion": "2022-12-22",
+   "last_update": "2024-11-08",
+   "url": "https://clinicaltrials.gov/study/NCT04430192"
+  },
+  {
    "nct": "NCT05579184",
    "title": "[Lu-177]Ludotadipep in Castration-resistant Prostate Cancer(CRPC): Investigation of Drug and Application_2",
    "phase": "Phase 2",
@@ -56426,6 +56709,37 @@
    "url": "https://clinicaltrials.gov/study/NCT06086327"
   },
   {
+   "nct": "NCT05121779",
+   "title": "Head-to-head Comparison of Diagnosis Value of Pulmonary Fibrosis on 68Ga-FAPI-04 and 18F-FDG PET-CT",
+   "phase": "Phase 1",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "68Ga-FAPI",
+   "sponsor": "Peking Union Medical College Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Pulmonary Fibrosis"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "68Ga-FAPI",
+    "18F-FDG"
+   ],
+   "enrollment": 80,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2021-11-18",
+   "primary_completion": "2025-12-01",
+   "last_update": "2024-11-25",
+   "url": "https://clinicaltrials.gov/study/NCT05121779"
+  },
+  {
    "nct": "NCT04596462",
    "title": "Characterizing SAPHO With 68Ga-FAPI PET/CT",
    "phase": "EARLY_Phase 1",
@@ -56778,6 +57092,36 @@
    "primary_completion": "2025-05-31",
    "last_update": "2023-07-24",
    "url": "https://clinicaltrials.gov/study/NCT05957640"
+  },
+  {
+   "nct": "NCT06688305",
+   "title": "68Ga-NI-FAPI PET/CT: First-in-human Study",
+   "phase": "EARLY_Phase 1",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "68Ga-NI-FAPI",
+   "sponsor": "First Affiliated Hospital of Fujian Medical University",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Malignant Neoplasm"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "68Ga-NI-FAPI"
+   ],
+   "enrollment": 40,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-08-01",
+   "primary_completion": "2025-07-31",
+   "last_update": "2024-11-14",
+   "url": "https://clinicaltrials.gov/study/NCT06688305"
   },
   {
    "nct": "NCT00022880",
@@ -57547,6 +57891,37 @@
    "primary_completion": "2022-12-31",
    "last_update": "2021-02-21",
    "url": "https://clinicaltrials.gov/study/NCT00790413"
+  },
+  {
+   "nct": "NCT06638034",
+   "title": "Diagnosis of Metastatic Tumors on 68Ga-FAPI-RGD PET-CT and Radioligand Therapy With 177Lu-FAPI-RGD",
+   "phase": "EARLY_Phase 1",
+   "status": "UNKNOWN",
+   "isotope": "177Lu",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Beta-",
+   "drug": "68Ga-FAPI-RGD for PET / CT scan and 177Lu-FAPI-RGD for therapy",
+   "sponsor": "Peking Union Medical College Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "FAP- Expressing Positive Tumors",
+    "RGD- Expressing Positive Tumors"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "68Ga-FAPI-RGD for PET / CT scan and 177Lu-FAPI-RGD for therapy"
+   ],
+   "enrollment": 15,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-05-01",
+   "primary_completion": "2025-01-01",
+   "last_update": "2024-10-15",
+   "url": "https://clinicaltrials.gov/study/NCT06638034"
   },
   {
    "nct": "NCT05732948",
@@ -58611,6 +58986,36 @@
    "url": "https://clinicaltrials.gov/study/NCT05485792"
   },
   {
+   "nct": "NCT06655922",
+   "title": "FAPI Imaging Assessment of Chronic Total Occlusion",
+   "phase": "N/A",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "FAPI Imaging",
+   "sponsor": "Lin Zhao",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Chronic Total Occlusion (CTO)"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "FAPI Imaging"
+   ],
+   "enrollment": 167,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-09-10",
+   "primary_completion": "2026-08-31",
+   "last_update": "2024-10-24",
+   "url": "https://clinicaltrials.gov/study/NCT06655922"
+  },
+  {
    "nct": "NCT02925702",
    "title": "PRORADIUM: Prospective Multi-centre Study of Prognostic Factors in mCRPC Patients Treated With Radium-223.",
    "phase": "N/A",
@@ -58918,38 +59323,6 @@
    "url": "https://clinicaltrials.gov/study/NCT06834412"
   },
   {
-   "nct": "NCT01763554",
-   "title": "Review of Medical Records of Patients Who Have Been Treated With Lutetium at the Cross Cancer Institute Between January 2010 and April 30, 2014",
-   "phase": "N/A",
-   "status": "UNKNOWN",
-   "isotope": "177Lu",
-   "ligand": "DOTATATE",
-   "target": "SSTR",
-   "drug_class": "Beta-",
-   "drug": "Lu-177 DOTA-TATE",
-   "sponsor": "AHS Cancer Control Alberta",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Neuroendocrine Tumors, NET"
-   ],
-   "neoplasia": "NET GEP",
-   "neoplasia_all": [
-    "NET GEP"
-   ],
-   "interventions": [
-    "Lu-177 DOTA-TATE"
-   ],
-   "enrollment": 115,
-   "countries": [
-    "Canada"
-   ],
-   "has_brazil": false,
-   "start_date": "2012-08",
-   "primary_completion": "2025-12",
-   "last_update": "2024-01-30",
-   "url": "https://clinicaltrials.gov/study/NCT01763554"
-  },
-  {
    "nct": "NCT03292991",
    "title": "REgistry of Selective Internal Radiation Therapy in TaiwaN (RESIN)",
    "phase": "N/A",
@@ -59071,6 +59444,39 @@
    "primary_completion": "2024-09",
    "last_update": "2023-10-23",
    "url": "https://clinicaltrials.gov/study/NCT06094530"
+  },
+  {
+   "nct": "NCT06712017",
+   "title": "Observational Study for SIR-Spheres Therapy for the Treatment of HCC Patients in China",
+   "phase": "N/A",
+   "status": "UNKNOWN",
+   "isotope": "90Y",
+   "ligand": "Microspheres",
+   "target": "Vascular (intra-arterial)",
+   "drug_class": "Beta-",
+   "drug": "Yttrium-90 (Y-90) resin microspheres",
+   "sponsor": "GrandPharma (China) Co., Ltd.",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Hepatocellular Carcinoma (HCC)",
+    "Hepatocellular Carcinoma Non-Resectable"
+   ],
+   "neoplasia": "CHC",
+   "neoplasia_all": [
+    "CHC"
+   ],
+   "interventions": [
+    "Yttrium-90 (Y-90) resin microspheres"
+   ],
+   "enrollment": 100,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-08-22",
+   "primary_completion": "2024-12-31",
+   "last_update": "2024-12-05",
+   "url": "https://clinicaltrials.gov/study/NCT06712017"
   },
   {
    "nct": "NCT04622631",
@@ -59655,34 +60061,6 @@
    "primary_completion": "2024-06",
    "last_update": "2023-04-14",
    "url": "https://clinicaltrials.gov/study/NCT05788874"
-  },
-  {
-   "nct": "NCT05824962",
-   "title": "A Non-invasive Diagnostic Model for Intestinal Fibrosis in Crohn's Disease Based on 18F-FAPI PET Imaging",
-   "phase": "N/A",
-   "status": "UNKNOWN",
-   "isotope": "",
-   "ligand": "FAPI",
-   "target": "FAP",
-   "drug_class": "Outro",
-   "drug": "A Non-invasive Diagnostic Model for Intestinal Fibrosis in Crohn's Disease Based",
-   "sponsor": "Xiao Chen",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Crohn Disease"
-   ],
-   "neoplasia": "Outro",
-   "neoplasia_all": [],
-   "interventions": [],
-   "enrollment": 50,
-   "countries": [
-    "China"
-   ],
-   "has_brazil": false,
-   "start_date": "2023-01-01",
-   "primary_completion": "2025-12-31",
-   "last_update": "2023-04-24",
-   "url": "https://clinicaltrials.gov/study/NCT05824962"
   },
   {
    "nct": "NCT05839483",
@@ -60449,6 +60827,68 @@
    "url": "https://clinicaltrials.gov/study/NCT06451536"
   },
   {
+   "nct": "NCT06634173",
+   "title": "The Diagnostic Value of FAPI PET/CT in Staging of Newly Diagnosed Prostate Cancer",
+   "phase": "NA",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "FAPI PET/CT",
+   "sponsor": "The Netherlands Cancer Institute",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Prostate Cancer",
+    "Prostate Cancer Metastatic"
+   ],
+   "neoplasia": "Próstata",
+   "neoplasia_all": [
+    "Próstata"
+   ],
+   "interventions": [
+    "FAPI PET/CT"
+   ],
+   "enrollment": 30,
+   "countries": [],
+   "has_brazil": false,
+   "start_date": "2024-12-01",
+   "primary_completion": "2025-12-01",
+   "last_update": "2024-10-09",
+   "url": "https://clinicaltrials.gov/study/NCT06634173"
+  },
+  {
+   "nct": "NCT06684028",
+   "title": "PET Image Exploration of Novel Tracer [68Ga]-FAPI-JNU Imaging Studies in Patients with Malignant Tumors",
+   "phase": "NA",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "68Ga-FAPI-JNU",
+   "sponsor": "Affiliated Hospital of Jiangnan University",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Cancer",
+    "Solid Malignancies"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "68Ga-FAPI-JNU"
+   ],
+   "enrollment": 30,
+   "countries": [
+    "China"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-07-12",
+   "primary_completion": "2025-07-31",
+   "last_update": "2025-01-22",
+   "url": "https://clinicaltrials.gov/study/NCT06684028"
+  },
+  {
    "nct": "NCT02783261",
    "title": "Prospective Post Y90 Liver Hypertrophy",
    "phase": "N/A",
@@ -60513,6 +60953,38 @@
    "primary_completion": "2022-08-30",
    "last_update": "2022-12-22",
    "url": "https://clinicaltrials.gov/study/NCT05662488"
+  },
+  {
+   "nct": "NCT05826158",
+   "title": "18F-mFBG LAFOV PET/CT Compared to 123I-mIBG Scintigraphy SPECT/CT for Evaluation of Children With Neuroblastoma",
+   "phase": "NA",
+   "status": "UNKNOWN",
+   "isotope": "131I",
+   "ligand": "MIBG",
+   "target": "NET (norepinephrine)",
+   "drug_class": "Beta-",
+   "drug": "18FmFBG imaging on the Large Field of View PET/CT (Total body PET/CT)",
+   "sponsor": "Copenhagen University Hospital, Rigshospitalet",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Neuroblastoma"
+   ],
+   "neoplasia": "Neuroblastoma",
+   "neoplasia_all": [
+    "Neuroblastoma"
+   ],
+   "interventions": [
+    "18FmFBG imaging on the Large Field of View PET/CT (Total body PET/CT)"
+   ],
+   "enrollment": 25,
+   "countries": [
+    "Denmark"
+   ],
+   "has_brazil": false,
+   "start_date": "2022-06-06",
+   "primary_completion": "2025-09-01",
+   "last_update": "2024-11-15",
+   "url": "https://clinicaltrials.gov/study/NCT05826158"
   },
   {
    "nct": "NCT03432949",
@@ -60905,6 +61377,36 @@
    "url": "https://clinicaltrials.gov/study/NCT06581744"
   },
   {
+   "nct": "NCT06691464",
+   "title": "FAPI PET/CT to Detect Fibroblast Activity in Non-resolving ARDS",
+   "phase": "N/A",
+   "status": "UNKNOWN",
+   "isotope": "",
+   "ligand": "FAPI",
+   "target": "FAP",
+   "drug_class": "Outro",
+   "drug": "PET",
+   "sponsor": "University Medical Center Groningen",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "ARDS (Moderate or Severe)"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "PET"
+   ],
+   "enrollment": 20,
+   "countries": [
+    "Netherlands"
+   ],
+   "has_brazil": false,
+   "start_date": "2024-09-01",
+   "primary_completion": "2026-06",
+   "last_update": "2025-04-02",
+   "url": "https://clinicaltrials.gov/study/NCT06691464"
+  },
+  {
    "nct": "NCT05609448",
    "title": "MRI-guided Holmium-166 Radioembolization",
    "phase": "NA",
@@ -61066,6 +61568,36 @@
    "primary_completion": "2024-11-08",
    "last_update": "2023-12-11",
    "url": "https://clinicaltrials.gov/study/NCT06028282"
+  },
+  {
+   "nct": "NCT06123676",
+   "title": "Introduction of Y90-PET-CT Post Radioembolisation Therapy Scans",
+   "phase": "NA",
+   "status": "UNKNOWN",
+   "isotope": "90Y",
+   "ligand": "Microspheres",
+   "target": "Vascular (intra-arterial)",
+   "drug_class": "Beta-",
+   "drug": "Y90-PET-CT scan",
+   "sponsor": "The Christie NHS Foundation Trust",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Cancer"
+   ],
+   "neoplasia": "Outro",
+   "neoplasia_all": [],
+   "interventions": [
+    "Y90-PET-CT scan"
+   ],
+   "enrollment": 10,
+   "countries": [
+    "United Kingdom"
+   ],
+   "has_brazil": false,
+   "start_date": "2023-10-09",
+   "primary_completion": "2026-05",
+   "last_update": "2024-11-05",
+   "url": "https://clinicaltrials.gov/study/NCT06123676"
   },
   {
    "nct": "NCT05613738",
